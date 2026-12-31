@@ -14,3 +14,6 @@ Screenshot*.png
 
 # local agent tracker (dev tool, not shipped)
 /agent-board/
+
+# local Claude worktrees
+/.claude/
