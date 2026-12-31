@@ -106,7 +106,7 @@ export function rewrite(res, m) {
   ];
   if (tr) {
     // server-side translation of the static text the game also translates at runtime (crawlers see the right language)
-    rules.push(["[data-i18n]", { element: e => { const k = e.getAttribute("data-i18n"); if (DICT[k]) e.setInnerContent(String(t(m.lang, k)), { html: true }); } }]);
+    rules.push(["[data-i18n]", { element: e => { const k = e.getAttribute("data-i18n"); if (DICT[k]) e.setInnerContent(String(t(m.lang, k)).replace(/href="\/(?!\/)/g, `href="${L.pre}/`), { html: true }); } }]);   // in-text links keep the language
     rules.push(["[data-i18n-aria]", { element: e => e.setAttribute("aria-label", t(m.lang, e.getAttribute("data-i18n-aria"))) }]);
     if (!m.ld) rules.push(['script[type="application/ld+json"]', { element: e => e.setInnerContent(JSON.stringify([videoGameLd(m.lang), faqLd(m.lang)]).replace(/</g, "\\u003c"), { html: true }) }]);
     // internal links keep the language

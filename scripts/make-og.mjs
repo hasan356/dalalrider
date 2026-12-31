@@ -1,6 +1,6 @@
 // node scripts/make-og.mjs → og.png (1200×630), apple-touch-icon.png (180), icon-512.png
 // Renders a real ride moment (auto mid-air off a GAP UP kicker over the RELIANCE refinery scenery) in headless
-// Chrome, plus the DalalRider sign. Uses the live chart from dalalrider.in when reachable, else the game's demo series.
+// Chrome, plus the DalalRider sign (hoardings that would be clipped at the frame edge are dropped). Uses the live chart from dalalrider.in when reachable, else the game's demo series.
 // Needs Google Chrome installed (CHROME=/path to override) and Node 22+ (global fetch + WebSocket).
 import { spawn } from "node:child_process";
 import fs from "node:fs";
@@ -41,6 +41,8 @@ addEventListener("load",()=>setTimeout(()=>{
   const step=()=>{t+=1000/60;loop(t);};   // drive the sim synchronously (rAF stubbed so loops don't pile up)
   while(n<600&&(bike.onGround||bike.airT<0.22)){step();n++;}
   keys.ArrowUp=keys.ShiftLeft=false;for(let i=0;i<40;i++)step();   // let the camera settle on the jump
+  // safe margins: keep only hoardings fully inside the frame (≥32px from the edges) and clear of the sign on the left
+  const hw=220,ref=camX+W*0.36;terrain.ins=(terrain.ins||[]).filter(b=>{const x=W*0.36+((LEAD+b.i)*terrain.seg-ref)*0.6;return x-hw/2>=560&&x+hw/2<=W-32;});
   window.requestAnimationFrame=raf;paused=true;clearToast();window.__OG_READY=1;
 },300));
 </script>`;
