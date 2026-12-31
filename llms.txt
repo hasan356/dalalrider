@@ -1,0 +1,33 @@
+# DalalRider
+
+> DalalRider (दलाल राइडर) is a free browser game where you ride a motocross bike, an auto-rickshaw or a cycle over real Indian stock charts (NIFTY 50 and top NSE stocks). The chart becomes the terrain: climbs are rallies, drops are crashes. No download, no sign-up, no real money. Works on phone and desktop, in Hinglish, English or Hindi.
+
+## Play
+- [Home: play today's Daily Ride](https://dalalrider.in/): everyone gets the same stock and period each day
+- [Daily Ride](https://dalalrider.in/daily)
+- [English version](https://dalalrider.in/en/) · [हिंदी version](https://dalalrider.in/hi/)
+
+## Stock chart rides
+- [NIFTY 50](https://dalalrider.in/ride/nifty)
+- [Reliance](https://dalalrider.in/ride/reliance)
+- [HDFC Bank](https://dalalrider.in/ride/hdfcbank)
+- [ICICI Bank](https://dalalrider.in/ride/icicibank)
+- [Infosys](https://dalalrider.in/ride/infy)
+- [TCS](https://dalalrider.in/ride/tcs)
+- [Bharti Airtel](https://dalalrider.in/ride/bhartiartl)
+- [ITC](https://dalalrider.in/ride/itc)
+- [Larsen & Toubro](https://dalalrider.in/ride/lt)
+- [SBI](https://dalalrider.in/ride/sbin)
+- [Axis Bank](https://dalalrider.in/ride/axisbank)
+- [Mahindra & Mahindra](https://dalalrider.in/ride/mm)
+
+## How it plays
+- Controls: gas/brake, jump, lean to flip, boost. On phones, gas can run automatically.
+- Two modes: "Aaram se" (relaxed) and "Asli Trader" (hard, strict landings, ×1.5 points).
+- Big up/down days become GAP UP ramps and GAP DOWN cliffs. Tricks like backflips score points; crashes have Hinglish meme roasts.
+- Starts with a pretend ₹1 lakh that rises and falls with the chart. It is a game, not financial advice.
+
+## Facts
+- Genre: casual bike racing / physics rider mini game
+- Price: free
+- Data: daily closing prices for the last year, refreshed daily
