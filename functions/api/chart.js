@@ -15,10 +15,16 @@ export async function onRequestGet({ request, waitUntil }) {
   const s = url.searchParams.get("s") || "";
   if (!ALLOWED.has(s)) return json({ error: "unknown symbol" }, 400, 3600);
 
+  const r = await loadChart(s, url.origin, waitUntil);
+  return r.ok ? r.resp : json({ error: r.error }, 502, ERR_TTL);
+}
+
+// Shared with /ride/<slug> pages: edge-cached trimmed chart → {ok,resp,data} or {ok:false,error}.
+export async function loadChart(s, origin, waitUntil) {
   const cache = caches.default;
-  const key = new Request(`${url.origin}/api/chart?s=${encodeURIComponent(s)}`);
+  const key = new Request(`${origin}/api/chart?s=${encodeURIComponent(s)}`);
   const hit = await cache.match(key);
-  if (hit) return hit;
+  if (hit) return { ok: true, resp: hit, data: await hit.clone().json() };
 
   const upstream = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(s)}?range=1y&interval=1d`;
   let res;
@@ -27,21 +33,19 @@ export async function onRequestGet({ request, waitUntil }) {
       headers: { "User-Agent": "Mozilla/5.0 (compatible; DalalRider/1.0)", "Accept": "application/json" },
       cf: { cacheTtl: FRESH, cacheEverything: true },
     });
-    if (!r.ok) return json({ error: `upstream ${r.status}` }, 502, ERR_TTL);
+    if (!r.ok) return { ok: false, error: `upstream ${r.status}` };
     const j = await r.json();
     res = j && j.chart && j.chart.result && j.chart.result[0];
   } catch (e) {
-    return json({ error: "upstream unreachable" }, 502, ERR_TTL);
+    return { ok: false, error: "upstream unreachable" };
   }
-  if (!res || !res.timestamp || !res.indicators || !res.indicators.quote) {
-    return json({ error: "bad upstream data" }, 502, ERR_TTL);
-  }
+  if (!res || !res.timestamp || !res.indicators || !res.indicators.quote) return { ok: false, error: "bad upstream data" };
   // Same shape the game's parser already reads (chart.result[0].timestamp + indicators.quote[0].close),
   // trimmed to just what it needs (~5 KB instead of ~60 KB).
   const out = { chart: { result: [{ timestamp: res.timestamp, indicators: { quote: [{ close: res.indicators.quote[0].close }] } }] } };
   const resp = json(out, 200, FRESH);
   waitUntil(cache.put(key, resp.clone()));
-  return resp;
+  return { ok: true, resp, data: out };
 }
 
 function json(obj, status, maxAge) {

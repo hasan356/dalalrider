@@ -1,0 +1,18 @@
+{
+  "name": "DalalRider — Ride any Indian stock chart",
+  "short_name": "DalalRider",
+  "description": "Free browser game: ride real NIFTY 50 and NSE stock charts on a bike, auto or cycle.",
+  "start_url": "/?ref=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a1240",
+  "theme_color": "#1a1240",
+  "lang": "en-IN",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

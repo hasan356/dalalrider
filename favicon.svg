@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#1a1240"/>
+  <g transform="translate(32 32)">
+    <g fill="#ff8a1e">
+      <circle cx="0" cy="-19" r="8"/><circle cx="13.4" cy="-13.4" r="8"/><circle cx="19" cy="0" r="8"/><circle cx="13.4" cy="13.4" r="8"/>
+      <circle cx="0" cy="19" r="8"/><circle cx="-13.4" cy="13.4" r="8"/><circle cx="-19" cy="0" r="8"/><circle cx="-13.4" cy="-13.4" r="8"/>
+    </g>
+    <g fill="#ffb627">
+      <circle cx="7.3" cy="-17.6" r="6.5"/><circle cx="17.6" cy="-7.3" r="6.5"/><circle cx="17.6" cy="7.3" r="6.5"/><circle cx="7.3" cy="17.6" r="6.5"/>
+      <circle cx="-7.3" cy="17.6" r="6.5"/><circle cx="-17.6" cy="7.3" r="6.5"/><circle cx="-17.6" cy="-7.3" r="6.5"/><circle cx="-7.3" cy="-17.6" r="6.5"/>
+    </g>
+    <circle r="13.5" fill="#fff4e0"/>
+    <text y="5.2" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="15" fill="#1a1240">DR</text>
+  </g>
+</svg>

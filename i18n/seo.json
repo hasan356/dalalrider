@@ -1,0 +1,135 @@
+{
+ "seo_stock_title": {
+  "hinglish": "{name} share chart pe ride karo: {sym} game · DalalRider",
+  "en": "{name} Share Chart Game: ride {sym} on DalalRider",
+  "hi": "{name} शेयर चार्ट गेम: {sym} पे राइड करो · DalalRider",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_index_title": {
+  "hinglish": "NIFTY 50 chart pe ride karo: free game · DalalRider",
+  "en": "NIFTY 50 Chart Game: ride the index on DalalRider",
+  "hi": "NIFTY 50 चार्ट गेम: इंडेक्स पे राइड करो · DalalRider",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_stock_desc": {
+  "hinglish": "{sym} 1 saal mein {chg}. Is chart pe bike, auto ya cycle chalao: free browser game, real NSE data, backflips aur roast. Not financial advice.",
+  "en": "{sym} moved {chg} in a year. Ride its chart on a bike, auto or cycle: free browser game, real NSE data, backflips and roasts. Not financial advice.",
+  "hi": "{sym} एक साल में {chg}। इस चार्ट पे बाइक, ऑटो या साइकिल चलाओ: फ़्री ब्राउज़र गेम, असली NSE डेटा, बैकफ़्लिप और रोस्ट। फ़ाइनेंशियल सलाह नहीं।",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_stock_desc_nofacts": {
+  "hinglish": "{name} ka chart ride karo DalalRider pe: free browser game, real NSE data. Bike, auto ya cycle chalao, backflip maaro. Not financial advice.",
+  "en": "Ride the {name} chart on DalalRider: a free browser game on real NSE data. Bike, auto or cycle, pull backflips. Not financial advice.",
+  "hi": "DalalRider पे {name} का चार्ट राइड करो: असली NSE डेटा पे फ़्री ब्राउज़र गेम। बाइक, ऑटो या साइकिल, बैकफ़्लिप मारो। फ़ाइनेंशियल सलाह नहीं।",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_stock_h1": {
+  "hinglish": "{name} chart pe ride karo",
+  "en": "Ride the {name} chart",
+  "hi": "{name} चार्ट पे राइड करो",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_what_idx": {
+  "hinglish": "NIFTY 50 index",
+  "en": "the NIFTY 50 index",
+  "hi": "NIFTY 50 इंडेक्स",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_what_stock": {
+  "hinglish": "{name} share",
+  "en": "{name} shares",
+  "hi": "{name} शेयर",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_stock_intro": {
+  "hinglish": "Ye {what} ka pichhle 1 saal ka daily chart hai, ab race track ban gaya: green din chadhai, red din dhalaan.",
+  "en": "This is one year of daily closes for {what}, turned into a race track: green days climb, red days drop.",
+  "hi": "ये {what} का पिछले 1 साल का डेली चार्ट है, अब रेस ट्रैक बन गया: हरे दिन चढ़ाई, लाल दिन ढलान।",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_stock_move": {
+  "hinglish": "Saal bhar mein {sym} {chg} gaya; sabse bada green din {up} ({upd}) aur sabse bada red din {dn} ({dnd}) tha. Abhi ka bhav {price}.",
+  "en": "Over the year {sym} moved {chg}; its biggest green day was {up} ({upd}) and its biggest red day {dn} ({dnd}). Last price {price}.",
+  "hi": "साल भर में {sym} {chg} चला; सबसे बड़ा हरा दिन {up} ({upd}) और सबसे बड़ा लाल दिन {dn} ({dnd}) था। अभी का भाव {price}।",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_stock_cta": {
+  "hinglish": "Gaadi chuno, gas do, aur dekho ₹1 lakh (game wala) kitna bachta hai.",
+  "en": "Pick a ride, hit the gas and see how much of your ₹1 lakh (game money) survives.",
+  "hi": "गाड़ी चुनो, गैस दो, और देखो ₹1 लाख (गेम वाला) कितना बचता है।",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_daily_title": {
+  "hinglish": "Daily Ride: aaj ka stock chart game · DalalRider",
+  "en": "Daily Ride: today's stock chart game · DalalRider",
+  "hi": "डेली राइड: आज का स्टॉक चार्ट गेम · DalalRider",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_daily_desc": {
+  "hinglish": "Roz ek naya NSE chart, sab ke liye same. Aaj ka Daily Ride khelo, backflip maaro aur dekho tumhara ₹1 lakh kitna bacha. Free browser game, not financial advice.",
+  "en": "A new NSE chart every day, same for everyone. Play today's Daily Ride, pull backflips and see how much of your ₹1 lakh is left. Free browser game, not financial advice.",
+  "hi": "रोज़ एक नया NSE चार्ट, सबके लिए एक। आज की डेली राइड खेलो, बैकफ़्लिप मारो और देखो तुम्हारा ₹1 लाख कितना बचा। फ़्री ब्राउज़र गेम, फ़ाइनेंशियल सलाह नहीं।",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_daily_h1": {
+  "hinglish": "Daily Ride: aaj ka chart, sab ke liye same",
+  "en": "Daily Ride: one chart today, same for everyone",
+  "hi": "डेली राइड: आज का चार्ट, सबके लिए एक",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_daily_intro": {
+  "hinglish": "Har din ek naya stock aur safar, poore India ke liye ek hi chart. Ride karo, score banao, screenshot share karo. Kal naya chart aayega.",
+  "en": "Every day a new stock and period, one chart for all of India. Ride it, set a score, share the screenshot. Tomorrow brings a new chart.",
+  "hi": "हर दिन एक नया स्टॉक और सफ़र, पूरे इंडिया के लिए एक ही चार्ट। राइड करो, स्कोर बनाओ, स्क्रीनशॉट शेयर करो। कल नया चार्ट आएगा।",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_404_title": {
+  "hinglish": "Chart nahi mila · DalalRider",
+  "en": "Chart not found · DalalRider",
+  "hi": "चार्ट नहीं मिला · DalalRider",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_404_h1": {
+  "hinglish": "404 · Ye chart exchange pe listed nahi hai",
+  "en": "404 · This chart isn't listed on the exchange",
+  "hi": "404 · ये चार्ट एक्सचेंज पे लिस्टेड नहीं है",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_404_body": {
+  "hinglish": "Shayad delist ho gaya. Ya typo. Dono mein paisa nahi milta.",
+  "en": "Maybe it got delisted. Or it's a typo. Neither one pays.",
+  "hi": "शायद डीलिस्ट हो गया। या टाइपो। दोनों में पैसा नहीं मिलता।",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "seo_404_cta": {
+  "hinglish": "🏍️ Bazaar pe wapas chalo",
+  "en": "🏍️ Back to the bazaar",
+  "hi": "🏍️ बाज़ार पे वापस चलो",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ },
+ "misc_lang_label": {
+  "hinglish": "Language",
+  "en": "Language",
+  "hi": "भाषा",
+  "where": "Pages Functions SEO pages / client titles (builder)",
+  "vars": []
+ }
+}

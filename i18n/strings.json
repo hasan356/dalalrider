@@ -1,0 +1,1745 @@
+{
+ "home_logo_sub": {
+  "hinglish": "दलाल राइडर",
+  "en": "दलाल राइडर",
+  "hi": "दलाल राइडर",
+  "where": "h1.logo small ~L289",
+  "vars": [],
+  "note": "Brand wordmark, keep Devanagari in all three"
+ },
+ "home_tagline": {
+  "hinglish": "Real <b>NIFTY 50</b> charts. Ek gaadi. Zero stop loss. Chart pe ride karo, P&amp;L pe roast khao.",
+  "en": "Real <b>NIFTY 50</b> charts. One ride. Zero stop loss. Ride the chart, get roasted on your P&amp;L.",
+  "hi": "असली <b>NIFTY 50</b> चार्ट। एक गाड़ी। ज़ीरो स्टॉप लॉस। चार्ट पे राइड करो, P&amp;L पे रोस्ट खाओ।",
+  "where": "p.tag ~L290",
+  "vars": [],
+  "note": "HTML (innerHTML)"
+ },
+ "home_ticket_aria": {
+  "hinglish": "Daily Ride ticket",
+  "en": "Daily Ride ticket",
+  "hi": "डेली राइड टिकट",
+  "where": "article.ticket aria-label ~L293",
+  "vars": []
+ },
+ "home_ticket_rail": {
+  "hinglish": "Aaj ki sawaari",
+  "en": "Today's ride",
+  "hi": "आज की सवारी",
+  "where": "ticket .rail ~L295",
+  "vars": []
+ },
+ "home_ticket_title": {
+  "hinglish": "Daily Ride",
+  "en": "Daily Ride",
+  "hi": "डेली राइड",
+  "where": "#tk-n ~L297 (static default)",
+  "vars": []
+ },
+ "home_ticket_title_n": {
+  "hinglish": "Daily Ride #{n}",
+  "en": "Daily Ride #{n}",
+  "hi": "डेली राइड #{n}",
+  "where": "renderTicket() #tk-n",
+  "vars": [
+   "n"
+  ]
+ },
+ "home_ticket_stamp": {
+  "hinglish": "AAJ<br>KA<br>SAFAR",
+  "en": "TODAY'S<br>RIDE",
+  "hi": "आज<br>का<br>सफ़र",
+  "where": "ticket .stamp ~L298",
+  "vars": [],
+  "note": "68px rotated circle, 3 lines max. EN uses 2 lines; 'TODAY'S' is the widest line, check fit"
+ },
+ "home_ticket_dt_stock": {
+  "hinglish": "Stock",
+  "en": "Stock",
+  "hi": "स्टॉक",
+  "where": "ticket dl dt ~L300",
+  "vars": []
+ },
+ "home_ticket_dt_period": {
+  "hinglish": "Safar",
+  "en": "Length",
+  "hi": "सफ़र",
+  "where": "ticket dl dt ~L301",
+  "vars": []
+ },
+ "home_ticket_dt_spice": {
+  "hinglish": "Teekha",
+  "en": "Spice",
+  "hi": "तीखा",
+  "where": "ticket dl dt ~L302",
+  "vars": []
+ },
+ "home_ticket_best_default": {
+  "hinglish": "Sab ek hi chart pe, kaun aage?",
+  "en": "Everyone, one chart. Who's ahead?",
+  "hi": "सब एक ही चार्ट पे, कौन आगे?",
+  "where": "#tk-best ~L308 (static)",
+  "vars": []
+ },
+ "home_ticket_best_first": {
+  "hinglish": "Sab ek hi chart pe. Aaj pehli ride kiski? 🏁",
+  "en": "Everyone, one chart. Who rides first today? 🏁",
+  "hi": "सब एक ही चार्ट पे। आज पहली राइड किसकी? 🏁",
+  "where": "renderTicket() #tk-best",
+  "vars": []
+ },
+ "home_ticket_best_pb": {
+  "hinglish": "Tera aaj ka best: <b class=\"num\">{pts} pts</b>. Sab ek hi chart pe, kaun aage?",
+  "en": "Your best today: <b class=\"num\">{pts} pts</b>. Everyone, one chart. Who's ahead?",
+  "hi": "तेरा आज का बेस्ट: <b class=\"num\">{pts} pts</b>। सब एक ही चार्ट पे, कौन आगे?",
+  "where": "renderTicket() #tk-best innerHTML",
+  "vars": [
+   "pts"
+  ],
+  "note": "pts is en-IN formatted"
+ },
+ "home_play_btn": {
+  "hinglish": "Chalo! {emoji}",
+  "en": "Let's go! {emoji}",
+  "hi": "चलो! {emoji}",
+  "where": "#daily-lbl ~L309, firePending(), vehicle change ~L1654",
+  "vars": [
+   "emoji"
+  ]
+ },
+ "home_play_loading": {
+  "hinglish": "loading {sym} chart…",
+  "en": "loading {sym} chart…",
+  "hi": "{sym} चार्ट आ रहा है…",
+  "where": "quickPlay() #daily-lbl",
+  "vars": [
+   "sym"
+  ],
+  "note": "Already English in current UI"
+ },
+ "home_random_btn": {
+  "hinglish": "🎲 Koi bhi chart",
+  "en": "🎲 Any chart",
+  "hi": "🎲 कोई भी चार्ट",
+  "where": "#play-random ~L312",
+  "vars": []
+ },
+ "home_board_title": {
+  "hinglish": "Aaj ka bazaar",
+  "en": "Today's market",
+  "hi": "आज का बाज़ार",
+  "where": "#bz ~L316",
+  "vars": []
+ },
+ "home_board_sub": {
+  "hinglish": "Koi bhi stock chuno, ride ka plan banao",
+  "en": "Pick any stock, plan your ride",
+  "hi": "कोई भी स्टॉक चुनो, राइड का प्लान बनाओ",
+  "where": "board-h p ~L316",
+  "vars": []
+ },
+ "home_col_stock": {
+  "hinglish": "Stock",
+  "en": "Stock",
+  "hi": "स्टॉक",
+  "where": ".cols ~L318",
+  "vars": []
+ },
+ "home_col_chart": {
+  "hinglish": "3 mahine ka chart",
+  "en": "3-month chart",
+  "hi": "3 महीने का चार्ट",
+  "where": ".cols ~L318",
+  "vars": []
+ },
+ "home_col_price": {
+  "hinglish": "Bhav",
+  "en": "Price",
+  "hi": "भाव",
+  "where": ".cols ~L318",
+  "vars": []
+ },
+ "home_col_change": {
+  "hinglish": "Badlav",
+  "en": "Change",
+  "hi": "बदलाव",
+  "where": ".cols ~L318",
+  "vars": []
+ },
+ "home_col_mood": {
+  "hinglish": "Mood",
+  "en": "Mood",
+  "hi": "मूड",
+  "where": ".cols ~L318",
+  "vars": []
+ },
+ "home_col_spice": {
+  "hinglish": "Teekha",
+  "en": "Spice",
+  "hi": "तीखा",
+  "where": ".cols ~L318",
+  "vars": []
+ },
+ "home_card_demo_suffix": {
+  "hinglish": " · demo chart",
+  "en": " · demo chart",
+  "hi": " · डेमो चार्ट",
+  "where": "renderCard() .nm",
+  "vars": []
+ },
+ "home_card_aria": {
+  "hinglish": "{name}, {change}, {spice}",
+  "en": "{name}, {change}, {spice}",
+  "hi": "{name}, {change}, {spice}",
+  "where": "renderCard() aria-label",
+  "vars": [
+   "name",
+   "change",
+   "spice"
+  ],
+  "note": "spice = misc_spice_levels[n-1]"
+ },
+ "home_about_title": {
+  "hinglish": "DalalRider kya hai?",
+  "en": "What is DalalRider?",
+  "hi": "DalalRider क्या है?",
+  "where": "#kya ~L323",
+  "vars": []
+ },
+ "home_about_body": {
+  "hinglish": "DalalRider ek free browser game hai jisme <b>stock market ka chart hi race track hai</b>. Real NIFTY 50 aur NSE stocks ke pichhle saal ke daily prices se pahaad aur khaai bante hain: green din chadhai, red din dhalaan. Bike, auto ya cycle chuno, gas do, backflip maaro aur dekho tumhara ₹1 lakh (game wala) ride ke end tak kitna bacha. Roz ek naya <a href=\"/daily\">Daily Ride</a> chart, sab ke liye same.",
+  "en": "DalalRider is a free browser game where <b>the stock market chart is the race track</b>. Last year's daily prices of real NIFTY 50 and NSE stocks become hills and valleys: green days go uphill, red days go downhill. Pick a bike, auto or cycle, hit the gas, pull backflips and see how much of your ₹1 lakh (game money) is left at the end. A new <a href=\"/daily\">Daily Ride</a> chart every day, same for everyone.",
+  "hi": "DalalRider एक फ़्री ब्राउज़र गेम है जिसमें <b>स्टॉक मार्केट का चार्ट ही रेस ट्रैक है</b>। असली NIFTY 50 और NSE स्टॉक्स के पिछले साल के डेली प्राइस से पहाड़ और खाई बनते हैं: ग्रीन दिन चढ़ाई, रेड दिन ढलान। बाइक, ऑटो या साइकिल चुनो, गैस दो, बैकफ़्लिप मारो और देखो तुम्हारा ₹1 लाख (गेम वाला) राइड के एंड तक कितना बचा। रोज़ एक नया <a href=\"/daily\">डेली राइड</a> चार्ट, सबके लिए सेम।",
+  "where": "section.about p ~L324",
+  "vars": [],
+  "note": "HTML; SEO copy, long-form, no length limit"
+ },
+ "home_about_stocks_lead": {
+  "hinglish": "Seedha ride karo:",
+  "en": "Ride straight in:",
+  "hi": "सीधा राइड करो:",
+  "where": "p.stocks ~L325",
+  "vars": [],
+  "note": "Followed by stock links (names not translated)"
+ },
+ "home_faq_title": {
+  "hinglish": "Sawaal-jawaab",
+  "en": "FAQ",
+  "hi": "सवाल-जवाब",
+  "where": "about h2 ~L326",
+  "vars": []
+ },
+ "home_faq_q1": {
+  "hinglish": "Kya isme real paisa lagta hai?",
+  "en": "Does it use real money?",
+  "hi": "क्या इसमें असली पैसा लगता है?",
+  "where": "faq ~L327",
+  "vars": []
+ },
+ "home_faq_a1": {
+  "hinglish": "Bilkul nahi. DalalRider ek free browser game hai. ₹1 lakh sirf game ka paisa hai, koi trading, koi deposit, koi login nahi. Not financial advice, just vibes.",
+  "en": "Not at all. DalalRider is a free browser game. The ₹1 lakh is game money only: no trading, no deposit, no login. Not financial advice, just vibes.",
+  "hi": "बिल्कुल नहीं। DalalRider एक फ़्री ब्राउज़र गेम है। ₹1 लाख सिर्फ़ गेम का पैसा है, कोई ट्रेडिंग नहीं, कोई डिपॉज़िट नहीं, कोई लॉगिन नहीं। फ़ाइनेंशियल सलाह नहीं, बस वाइब्स।",
+  "where": "faq ~L327",
+  "vars": []
+ },
+ "home_faq_q2": {
+  "hinglish": "Kaunse stocks pe ride kar sakte hain?",
+  "en": "Which stocks can I ride?",
+  "hi": "कौन-से स्टॉक्स पे राइड कर सकते हैं?",
+  "where": "faq ~L327",
+  "vars": []
+ },
+ "home_faq_a2": {
+  "hinglish": "NIFTY 50 index aur 11 bade NSE stocks: HDFC Bank, Reliance, ICICI Bank, Infosys, Bharti Airtel, TCS, ITC, L&T, SBI, Axis Bank aur Mahindra & Mahindra.",
+  "en": "The NIFTY 50 index and 11 big NSE stocks: HDFC Bank, Reliance, ICICI Bank, Infosys, Bharti Airtel, TCS, ITC, L&T, SBI, Axis Bank and Mahindra & Mahindra.",
+  "hi": "NIFTY 50 इंडेक्स और 11 बड़े NSE स्टॉक्स: HDFC Bank, Reliance, ICICI Bank, Infosys, Bharti Airtel, TCS, ITC, L&T, SBI, Axis Bank और Mahindra & Mahindra।",
+  "where": "faq ~L327",
+  "vars": [],
+  "note": "Company names stay Latin"
+ },
+ "home_faq_q3": {
+  "hinglish": "Kaise khelte hain?",
+  "en": "How do I play?",
+  "hi": "कैसे खेलते हैं?",
+  "where": "faq ~L327",
+  "vars": []
+ },
+ "home_faq_a3": {
+  "hinglish": "Gas dabao (↑ ya GAS button) aur chart pe chadho. Hawa mein ← ya ⟲ se backflip maaro, seedha land karo. Ulta gire toh stop loss. Phone pe GAS: AUTO bhi hai, bas flips sambhalo.",
+  "en": "Hold gas (↑ or the GAS button) and climb the chart. In the air, use ← or ⟲ to backflip, then land straight. Land upside down and it's stop loss. On phones there's GAS: AUTO too, so you just handle the flips.",
+  "hi": "गैस दबाओ (↑ या GAS बटन) और चार्ट पे चढ़ो। हवा में ← या ⟲ से बैकफ़्लिप मारो, सीधा लैंड करो। उल्टा गिरे तो स्टॉप लॉस। फ़ोन पे GAS: AUTO भी है, बस फ़्लिप्स संभालो।",
+  "where": "faq ~L327",
+  "vars": [],
+  "note": "Button names GAS / GAS: AUTO must match hud_touch_* in the chosen language"
+ },
+ "home_faq_q4": {
+  "hinglish": "Kya DalalRider free hai?",
+  "en": "Is DalalRider free?",
+  "hi": "क्या DalalRider फ़्री है?",
+  "where": "faq ~L327",
+  "vars": []
+ },
+ "home_faq_a4": {
+  "hinglish": "Haan, poora free hai. Koi app download nahi, koi sign-up nahi. Phone ya laptop ke browser mein seedha khelo.",
+  "en": "Yes, totally free. No app download, no sign-up. Just play in your phone or laptop browser.",
+  "hi": "हाँ, पूरा फ़्री है। कोई ऐप डाउनलोड नहीं, कोई साइन-अप नहीं। फ़ोन या लैपटॉप के ब्राउज़र में सीधा खेलो।",
+  "where": "faq ~L327",
+  "vars": []
+ },
+ "home_faq_q5": {
+  "hinglish": "Chart ka data kahan se aata hai?",
+  "en": "Where does the chart data come from?",
+  "hi": "चार्ट का डेटा कहाँ से आता है?",
+  "where": "faq ~L327",
+  "vars": []
+ },
+ "home_faq_a5": {
+  "hinglish": "Last 1 saal ke daily closing prices (NSE, Yahoo Finance se), har kuch ghante mein refresh. Data na mile toh demo chart chalta hai.",
+  "en": "Daily closing prices for the last year (NSE, via Yahoo Finance), refreshed every few hours. If data can't load, a demo chart runs instead.",
+  "hi": "पिछले 1 साल के डेली क्लोज़िंग प्राइस (NSE, Yahoo Finance से), हर कुछ घंटों में रिफ़्रेश। डेटा न मिले तो डेमो चार्ट चलता है।",
+  "where": "faq ~L327",
+  "vars": []
+ },
+ "home_footer": {
+  "hinglish": "Not SEBI registered. Not financial advice. Just vibes. 🏍️",
+  "en": "Not SEBI registered. Not financial advice. Just vibes. 🏍️",
+  "hi": "SEBI रजिस्टर्ड नहीं। फ़ाइनेंशियल सलाह नहीं। बस वाइब्स। 🏍️",
+  "where": "footer ~L330",
+  "vars": [],
+  "note": "Disclaimer: keep meaning exact in every language"
+ },
+ "status_loading": {
+  "hinglish": "live NSE data aa raha hai…",
+  "en": "fetching live NSE data…",
+  "hi": "लाइव NSE डेटा आ रहा है…",
+  "where": "#datastatus ~L291 (static)",
+  "vars": []
+ },
+ "status_cached": {
+  "hinglish": "saved charts loaded · refreshing…",
+  "en": "saved charts loaded · refreshing…",
+  "hi": "सेव चार्ट लोड हुए · रिफ़्रेश…",
+  "where": "loadAll() #datastatus innerHTML",
+  "vars": [],
+  "note": "Already English today; prefixed by dot span in code"
+ },
+ "status_live": {
+  "hinglish": "asli NSE charts · {live}/{total} stocks live",
+  "en": "real NSE charts · {live}/{total} stocks live",
+  "hi": "असली NSE चार्ट · {live}/{total} स्टॉक्स लाइव",
+  "where": "loadAll() #datastatus",
+  "vars": [
+   "live",
+   "total"
+  ]
+ },
+ "status_demo": {
+  "hinglish": "Demo charts chal rahe hain (live data nahi mila)",
+  "en": "Running demo charts (couldn't get live data)",
+  "hi": "डेमो चार्ट चल रहे हैं (लाइव डेटा नहीं मिला)",
+  "where": "loadAll() #datastatus (fallback / error)",
+  "vars": []
+ },
+ "sheet_close_aria": {
+  "hinglish": "Band karo",
+  "en": "Close",
+  "hi": "बंद करो",
+  "where": "#d-back aria-label ~L339",
+  "vars": []
+ },
+ "sheet_chart_aria": {
+  "hinglish": "Chart preview",
+  "en": "Chart preview",
+  "hi": "चार्ट प्रीव्यू",
+  "where": "#d-chart aria-label ~L343",
+  "vars": []
+ },
+ "sheet_loading": {
+  "hinglish": "chart aa raha hai…",
+  "en": "loading chart…",
+  "hi": "चार्ट आ रहा है…",
+  "where": "#d-loading ~L343",
+  "vars": []
+ },
+ "sheet_note_live": {
+  "hinglish": "Live NSE data · {from} → {to}",
+  "en": "Live NSE data · {from} → {to}",
+  "hi": "लाइव NSE डेटा · {from} → {to}",
+  "where": "renderDetail() #d-note",
+  "vars": [
+   "from",
+   "to"
+  ],
+  "note": "dates are YYYY-MM-DD"
+ },
+ "sheet_note_demo": {
+  "hinglish": "Demo chart (live data nahi mila) · refresh karke dekho",
+  "en": "Demo chart (no live data) · try refreshing",
+  "hi": "डेमो चार्ट (लाइव डेटा नहीं मिला) · रिफ़्रेश करके देखो",
+  "where": "renderDetail() #d-note",
+  "vars": []
+ },
+ "sheet_period_label": {
+  "hinglish": "Kitna lamba safar?",
+  "en": "How long a ride?",
+  "hi": "कितना लंबा सफ़र?",
+  "where": ".label ~L345",
+  "vars": []
+ },
+ "sheet_period_3m": {
+  "hinglish": "3 mahine",
+  "en": "3 months",
+  "hi": "3 महीने",
+  "where": "pill data-p=3M ~L347; PLABEL; insightsFor span",
+  "vars": []
+ },
+ "sheet_period_6m": {
+  "hinglish": "6 mahine",
+  "en": "6 months",
+  "hi": "6 महीने",
+  "where": "pill data-p=6M ~L348; PLABEL; insightsFor span",
+  "vars": []
+ },
+ "sheet_period_1y": {
+  "hinglish": "1 saal",
+  "en": "1 year",
+  "hi": "1 साल",
+  "where": "pill data-p=1Y ~L349; PLABEL",
+  "vars": []
+ },
+ "sheet_vehicle_label": {
+  "hinglish": "Kis pe chaloge?",
+  "en": "Pick your ride",
+  "hi": "किस पे चलोगे?",
+  "where": ".label ~L351",
+  "vars": []
+ },
+ "sheet_veh_bike": {
+  "hinglish": "Bike",
+  "en": "Bike",
+  "hi": "बाइक",
+  "where": "vcard bike ~L353; VEHICLES.bike.label",
+  "vars": []
+ },
+ "sheet_veh_bike_sub": {
+  "hinglish": "Tez aur tricky",
+  "en": "Fast and tricky",
+  "hi": "तेज़ और ट्रिकी",
+  "where": "vcard small ~L353",
+  "vars": []
+ },
+ "sheet_veh_auto": {
+  "hinglish": "Auto",
+  "en": "Auto",
+  "hi": "ऑटो",
+  "where": "vcard auto ~L354; VEHICLES.auto.label",
+  "vars": []
+ },
+ "sheet_veh_auto_sub": {
+  "hinglish": "Dheere, par dil se",
+  "en": "Slow, but all heart",
+  "hi": "धीरे, पर दिल से",
+  "where": "vcard small ~L354",
+  "vars": []
+ },
+ "sheet_veh_cycle": {
+  "hinglish": "Cycle",
+  "en": "Cycle",
+  "hi": "साइकिल",
+  "where": "vcard cycle ~L355; VEHICLES.cycle.label",
+  "vars": []
+ },
+ "sheet_veh_cycle_sub": {
+  "hinglish": "Halka, hawa mein udta",
+  "en": "Light, basically flies",
+  "hi": "हल्की, हवा में उड़ती",
+  "where": "vcard small ~L355",
+  "vars": [],
+  "note": "Hindi uses feminine (साइकिल is feminine)"
+ },
+ "sheet_mode_label": {
+  "hinglish": "Kaisa khelna hai?",
+  "en": "Pick your vibe",
+  "hi": "कैसे खेलना है?",
+  "where": ".label ~L357",
+  "vars": []
+ },
+ "sheet_mode_aaram": {
+  "hinglish": "🛺 Aaram se",
+  "en": "🛺 Chill mode",
+  "hi": "🛺 आराम से",
+  "where": "pill data-m=aaram ~L359",
+  "vars": []
+ },
+ "sheet_mode_asli": {
+  "hinglish": "🔥 Asli Trader (×1.5)",
+  "en": "🔥 Pro Trader (×1.5)",
+  "hi": "🔥 असली ट्रेडर (×1.5)",
+  "where": "pill data-m=asli ~L360",
+  "vars": []
+ },
+ "sheet_go": {
+  "hinglish": "Chalo! {emoji}",
+  "en": "Let's go! {emoji}",
+  "hi": "चलो! {emoji}",
+  "where": "#go-t ~L363, ~L1653",
+  "vars": [
+   "emoji"
+  ]
+ },
+ "sheet_fine": {
+  "hinglish": "Ride shuru hote hi ₹1 lakh lag jaate hain. Chart jaisa, jeb waisi.",
+  "en": "Your ₹1 lakh goes in when the ride starts. Your wallet follows the chart.",
+  "hi": "राइड शुरू होते ही ₹1 लाख लग जाते हैं। चार्ट जैसा, जेब वैसी।",
+  "where": "p.fine ~L364",
+  "vars": []
+ },
+ "hud_progress_aria": {
+  "hinglish": "Chart progress",
+  "en": "Chart progress",
+  "hi": "चार्ट प्रोग्रेस",
+  "where": "#prog aria-label ~L368",
+  "vars": []
+ },
+ "hud_sym_default": {
+  "hinglish": "Start",
+  "en": "Start",
+  "hi": "स्टार्ट",
+  "where": "#h-sym ~L368 (static)",
+  "vars": []
+ },
+ "hud_sym": {
+  "hinglish": "{sym} · {period}",
+  "en": "{sym} · {period}",
+  "hi": "{sym} · {period}",
+  "where": "updateHUD() #h-sym ~L2768",
+  "vars": [
+   "sym",
+   "period"
+  ],
+  "note": "period is the raw code 3M/6M/1Y today; keep or map to sheet_period_*"
+ },
+ "hud_demo_suffix": {
+  "hinglish": " · demo",
+  "en": " · demo",
+  "hi": " · डेमो",
+  "where": "updateHUD() #h-sym",
+  "vars": []
+ },
+ "hud_pts": {
+  "hinglish": "pts",
+  "en": "pts",
+  "hi": "pts",
+  "where": "HUD .score small ~L369; results .big small; o-best",
+  "vars": [],
+  "note": "Kept as 'pts' in all three: tiny slot, पॉइंट्स would be ~2x wider"
+ },
+ "hud_nitro_title": {
+  "hinglish": "Nitro",
+  "en": "Nitro",
+  "hi": "नाइट्रो",
+  "where": "#nitrobar title ~L369",
+  "vars": []
+ },
+ "hud_streak": {
+  "hinglish": "COMBO ×{n}",
+  "en": "COMBO ×{n}",
+  "hi": "कॉम्बो ×{n}",
+  "where": "updateHUD() #h-streak",
+  "vars": [
+   "n"
+  ]
+ },
+ "hud_asli_badge": {
+  "hinglish": "🔥 Asli",
+  "en": "🔥 Pro",
+  "hi": "🔥 असली",
+  "where": "#h-asli ~L369",
+  "vars": []
+ },
+ "hud_mute_aria": {
+  "hinglish": "Awaaz",
+  "en": "Sound",
+  "hi": "आवाज़",
+  "where": "#mute aria-label ~L370",
+  "vars": []
+ },
+ "hud_pause_aria": {
+  "hinglish": "Ruko",
+  "en": "Pause",
+  "hi": "रुको",
+  "where": "#g-home aria-label ~L370",
+  "vars": []
+ },
+ "hud_wallet_sub": {
+  "hinglish": "Jeb mein {amount}",
+  "en": "Wallet {amount}",
+  "hi": "जेब में {amount}",
+  "where": "#jeb .sub ~L371",
+  "vars": [
+   "amount"
+  ],
+  "note": "amount like ₹1,00,000 (span#h-jeb). EN drops 'in' to fit the mobile pill"
+ },
+ "hud_pause_title": {
+  "hinglish": "Ruko zara ⏸",
+  "en": "Hold up ⏸",
+  "hi": "रुको ज़रा ⏸",
+  "where": "#pause h2 ~L372",
+  "vars": []
+ },
+ "hud_pause_body": {
+  "hinglish": "Market thoda saans le raha hai.",
+  "en": "The market's catching its breath.",
+  "hi": "मार्केट थोड़ा साँस ले रहा है।",
+  "where": "#pause p ~L372",
+  "vars": []
+ },
+ "hud_resume": {
+  "hinglish": "▶ Chalo",
+  "en": "▶ Resume",
+  "hi": "▶ चलो",
+  "where": "#p-resume ~L373",
+  "vars": []
+ },
+ "hud_home": {
+  "hinglish": "🏠 Home",
+  "en": "🏠 Home",
+  "hi": "🏠 होम",
+  "where": "#p-home ~L373, #o-menu ~L396 (+aria-label 'Home')",
+  "vars": []
+ },
+ "hud_touch_gas_auto": {
+  "hinglish": "GAS: AUTO",
+  "en": "GAS: AUTO",
+  "hi": "गैस: ऑटो",
+  "where": "#t-auto ~L401, setAutoGas() ~L1719",
+  "vars": [],
+  "note": "12px letter-spaced pill"
+ },
+ "hud_touch_gas_manual": {
+  "hinglish": "GAS: MANUAL",
+  "en": "GAS: MANUAL",
+  "hi": "गैस: मैनुअल",
+  "where": "setAutoGas() ~L1719",
+  "vars": []
+ },
+ "hud_touch_flip": {
+  "hinglish": "FLIP",
+  "en": "FLIP",
+  "hi": "पलटी",
+  "where": "#t-left small ~L402",
+  "vars": [],
+  "note": "10px letter-spaced label under the icon; Devanagari at 10px is hard to read, consider 12px or keep English in hi"
+ },
+ "hud_touch_lean": {
+  "hinglish": "LEAN",
+  "en": "LEAN",
+  "hi": "झुको",
+  "where": "#t-right small ~L402",
+  "vars": []
+ },
+ "hud_touch_boost": {
+  "hinglish": "BOOST",
+  "en": "BOOST",
+  "hi": "बूस्ट",
+  "where": "#t-nitro small ~L403",
+  "vars": []
+ },
+ "hud_touch_jump": {
+  "hinglish": "JUMP",
+  "en": "JUMP",
+  "hi": "जंप",
+  "where": "#t-jump small ~L403",
+  "vars": []
+ },
+ "hud_touch_gas": {
+  "hinglish": "GAS",
+  "en": "GAS",
+  "hi": "गैस",
+  "where": "#t-gas small ~L403",
+  "vars": []
+ },
+ "hud_countdown_go": {
+  "hinglish": "MARKET KHUL GAYA!",
+  "en": "MARKET'S OPEN!",
+  "hi": "मार्केट खुल गया!",
+  "where": "drawCount() canvas ~L2641",
+  "vars": [],
+  "note": "Canvas text, system-ui. Code appends ' 🔔' when CANVAS_EMOJI"
+ },
+ "toast_buy_the_dip": {
+  "hinglish": "BUY THE DIP 📉",
+  "en": "BUY THE DIP 📉",
+  "hi": "BUY THE DIP 📉",
+  "where": "memes() ambient ~L1758",
+  "vars": [],
+  "meme_keep_english": true
+ },
+ "toast_to_the_moon": {
+  "hinglish": "TO THE MOON 🚀",
+  "en": "TO THE MOON 🚀",
+  "hi": "TO THE MOON 🚀",
+  "where": "memes() ambient ~L1759",
+  "vars": [],
+  "meme_keep_english": true
+ },
+ "toast_hodl": {
+  "hinglish": "HODL… 💎🙌",
+  "en": "HODL… 💎🙌",
+  "hi": "HODL… 💎🙌",
+  "where": "memes() ambient ~L1763",
+  "vars": [],
+  "meme_keep_english": true
+ },
+ "toast_nos": {
+  "hinglish": "NOS dabao ⚡",
+  "en": "Hit the NOS ⚡",
+  "hi": "NOS दबाओ ⚡",
+  "where": "memes() toast ~L1762 (stuck hint)",
+  "vars": []
+ },
+ "toast_green": {
+  "hinglish": "GREEN HAI BHAI 💚",
+  "en": "WE'RE IN THE GREEN 💚",
+  "hi": "ग्रीन है भाई 💚",
+  "where": "memes() ambient ~L1765",
+  "vars": [],
+  "note": "EN 125% of Hinglish; toast wraps (max-width 86vw), OK"
+ },
+ "toast_paper_loss": {
+  "hinglish": "PAPER LOSS HAI, CHILL 😬",
+  "en": "JUST A PAPER LOSS, CHILL 😬",
+  "hi": "पेपर लॉस है, चिल 😬",
+  "where": "memes() ambient ~L1766",
+  "vars": []
+ },
+ "toast_circuit_breaker": {
+  "hinglish": "CIRCUIT BREAKER?! ⚡",
+  "en": "CIRCUIT BREAKER?! ⚡",
+  "hi": "सर्किट ब्रेकर?! ⚡",
+  "where": "memes() ambient ~L1767",
+  "vars": []
+ },
+ "toast_award": {
+  "hinglish": "{label} ×{streak} +{pts}",
+  "en": "{label} ×{streak} +{pts}",
+  "hi": "{label} ×{streak} +{pts}",
+  "where": "award() ~L1772",
+  "vars": [
+   "label",
+   "streak",
+   "pts"
+  ],
+  "note": "' ×{streak}' only when streak>1"
+ },
+ "toast_trick_flip_suffix": {
+  "hinglish": "PALTI",
+  "en": "FLIP",
+  "hi": "पलटी",
+  "where": "landScore() ~L1793: '{named} {n}× PALTI'",
+  "vars": [],
+  "note": "Built as named+' '+(n>1?n+'× ':'')+suffix"
+ },
+ "toast_trick_backflip": {
+  "hinglish": "BACKFLIP",
+  "en": "BACKFLIP",
+  "hi": "बैकफ़्लिप",
+  "where": "landScore() ~L1794: '{n}× BACKFLIP'",
+  "vars": []
+ },
+ "toast_trick_bahubali": {
+  "hinglish": "BAHUBALI",
+  "en": "BAHUBALI",
+  "hi": "बाहुबली",
+  "where": "landScore() ~L1788 (triple flip); also results 'Best combo'",
+  "vars": [],
+  "note": "Film title used as pop-culture word, widely known; kept in EN"
+ },
+ "toast_trick_double_dhamaka": {
+  "hinglish": "DOUBLE DHAMAKA",
+  "en": "DOUBLE TROUBLE",
+  "hi": "डबल धमाका",
+  "where": "landScore() ~L1789 (double flip); results 'Best combo'",
+  "vars": []
+ },
+ "toast_trick_nitro_palti": {
+  "hinglish": "NITRO PALTI",
+  "en": "NITRO FLIP",
+  "hi": "नाइट्रो पलटी",
+  "where": "landScore() ~L1790; results 'Best combo'",
+  "vars": []
+ },
+ "toast_trick_multibagger": {
+  "hinglish": "MULTIBAGGER",
+  "en": "MULTIBAGGER",
+  "hi": "मल्टीबैगर",
+  "where": "landScore() ~L1791; results 'Best combo'",
+  "vars": [],
+  "meme_keep_english": true
+ },
+ "toast_trick_diamond_air": {
+  "hinglish": "DIAMOND HANDS AIR",
+  "en": "DIAMOND HANDS AIR",
+  "hi": "डायमंड हैंड्स एयर",
+  "where": "landScore() ~L1795",
+  "vars": []
+ },
+ "toast_trick_big_air": {
+  "hinglish": "BIG AIR",
+  "en": "BIG AIR",
+  "hi": "बिग एयर",
+  "where": "landScore() ~L1796",
+  "vars": []
+ },
+ "toast_wheelie": {
+  "hinglish": "WHEELIE = BULLISH 🔥",
+  "en": "WHEELIE = BULLISH 🔥",
+  "hi": "व्हीली = बुलिश 🔥",
+  "where": "wheelieRule() ~L1803",
+  "vars": []
+ },
+ "toast_stoppie": {
+  "hinglish": "STOPPIE = BEARISH 🔥",
+  "en": "STOPPIE = BEARISH 🔥",
+  "hi": "स्टॉपी = बेयरिश 🔥",
+  "where": "wheelieRule() ~L1803",
+  "vars": []
+ },
+ "toast_tow": {
+  "hinglish": "TOW TRUCK AAYA 🚛",
+  "en": "TOW TRUCK'S HERE 🚛",
+  "hi": "टो ट्रक आया 🚛",
+  "where": "respawn() ~L1825",
+  "vars": []
+ },
+ "toast_bazaar_band": {
+  "hinglish": "BAZAAR BAND 🔔",
+  "en": "MARKET CLOSED 🔔",
+  "hi": "बाज़ार बंद 🔔",
+  "where": "finish() ~L2022 (loss finish)",
+  "vars": []
+ },
+ "toast_share_saved": {
+  "hinglish": "Image saved + caption copied 📋",
+  "en": "Image saved + caption copied 📋",
+  "hi": "इमेज सेव + कैप्शन कॉपी 📋",
+  "where": "shareRun() fallback ~L2146",
+  "vars": []
+ },
+ "toast_rotate": {
+  "hinglish": "📱 Phone ghumao, better dikhega",
+  "en": "📱 Turn your phone, it looks better",
+  "hi": "📱 फ़ोन घुमाओ, बेहतर दिखेगा",
+  "where": "startRun() ~L2857",
+  "vars": []
+ },
+ "crash_bike": {
+  "hinglish": [
+   "STOP LOSS HIT −20",
+   "LOWER CIRCUIT −20",
+   "MARGIN CALL −20",
+   "REKT −20"
+  ],
+  "en": [
+   "STOP LOSS HIT −20",
+   "LOWER CIRCUIT −20",
+   "MARGIN CALL −20",
+   "REKT −20"
+  ],
+  "hi": [
+   "STOP LOSS HIT −20",
+   "लोअर सर्किट −20",
+   "मार्जिन कॉल −20",
+   "REKT −20"
+  ],
+  "where": "VEHICLES.bike.rekt ~L1133",
+  "vars": [],
+  "note": "STOP LOSS HIT and REKT are meme terms kept English everywhere; −20 is the point penalty (U+2212)"
+ },
+ "crash_auto": {
+  "hinglish": [
+   "AUTO PALTI −20",
+   "METER DOWN −20",
+   "LOWER CIRCUIT −20",
+   "MARGIN CALL −20"
+  ],
+  "en": [
+   "AUTO FLIPPED −20",
+   "METER DOWN −20",
+   "LOWER CIRCUIT −20",
+   "MARGIN CALL −20"
+  ],
+  "hi": [
+   "ऑटो पलटी −20",
+   "मीटर डाउन −20",
+   "लोअर सर्किट −20",
+   "मार्जिन कॉल −20"
+  ],
+  "where": "VEHICLES.auto.rekt ~L1135",
+  "vars": [],
+  "note": "Index 0 must equal crash_auto_palti: crash() compares lastRekt to the literal 'AUTO PALTI −20'; switch that to compare keys/indices"
+ },
+ "crash_cycle": {
+  "hinglish": [
+   "CHAIN UTRI −20",
+   "PUNCTURE −20",
+   "STOP LOSS HIT −20",
+   "REKT −20"
+  ],
+  "en": [
+   "CHAIN CAME OFF −20",
+   "PUNCTURE −20",
+   "STOP LOSS HIT −20",
+   "REKT −20"
+  ],
+  "hi": [
+   "चेन उतरी −20",
+   "पंचर −20",
+   "STOP LOSS HIT −20",
+   "REKT −20"
+  ],
+  "where": "VEHICLES.cycle.rekt ~L1137",
+  "vars": []
+ },
+ "crash_auto_palti": {
+  "hinglish": "AUTO PALTI −20",
+  "en": "AUTO FLIPPED −20",
+  "hi": "ऑटो पलटी −20",
+  "where": "crash() ~L1968 (roof hit on auto)",
+  "vars": []
+ },
+ "crash_sebi": {
+  "hinglish": "SEBI SE SHIKAYAT KARU? −20",
+  "en": "COMPLAINING TO SEBI? −20",
+  "hi": "SEBI से शिकायत करूँ? −20",
+  "where": "crash() ~L1965 (6th crash, once)",
+  "vars": []
+ },
+ "crash_bhai": {
+  "hinglish": "BHAI NE BOLA THA −20",
+  "en": "BUT BRO SAID SO −20",
+  "hi": "भाई ने बोला था −20",
+  "where": "crash() ~L1966 (3rd crash)",
+  "vars": []
+ },
+ "crash_averaging": {
+  "hinglish": "AVERAGING DOWN? 🤡 −20",
+  "en": "AVERAGING DOWN? 🤡 −20",
+  "hi": "AVERAGING DOWN? 🤡 −20",
+  "where": "crash() ~L1967 (quick repeat crash)",
+  "vars": [],
+  "meme_keep_english": true
+ },
+ "rank_sultan_name": {
+  "hinglish": "Dalal Street Ka Sultan",
+  "en": "Sultan of Dalal Street",
+  "hi": "दलाल स्ट्रीट का सुल्तान",
+  "where": "RANKS[].n ~L1978-1985; #o-rank, share card, captions {rank}",
+  "vars": [],
+  "note": "Share card fits rank via fitFont at 84px/960px"
+ },
+ "rank_sultan_roast": {
+  "hinglish": "Market bhi tera, tricks bhi teri. Screenshot le, flex kar.",
+  "en": "The market's yours, the tricks are yours. Screenshot it, flex.",
+  "hi": "मार्केट भी तेरा, ट्रिक्स भी तेरी। स्क्रीनशॉट ले, फ़्लेक्स कर।",
+  "where": "RANKS[].r ~L1978-1985; #o-roast, share card (2 lines max, wrapText)",
+  "vars": []
+ },
+ "rank_diamond_name": {
+  "hinglish": "Diamond Hands",
+  "en": "Diamond Hands",
+  "hi": "डायमंड हैंड्स",
+  "where": "RANKS[].n ~L1978-1985; #o-rank, share card, captions {rank}",
+  "vars": [],
+  "note": "Share card fits rank via fitFont at 84px/960px"
+ },
+ "rank_diamond_roast": {
+  "hinglish": "Chart gira, tu nahi gira. Respect.",
+  "en": "The chart fell. You didn't. Respect.",
+  "hi": "चार्ट गिरा, तू नहीं गिरा। रिस्पेक्ट।",
+  "where": "RANKS[].r ~L1978-1985; #o-roast, share card (2 lines max, wrapText)",
+  "vars": [],
+  "note": "Hindi 'तू नहीं गिरा' assumes masculine; neutral alt: 'चार्ट गिरा, तुम टिके रहे।' is also gendered. Accept or rephrase"
+ },
+ "rank_tipwala_name": {
+  "hinglish": "Tip-wala Uncle",
+  "en": "Hot-Tip Uncle",
+  "hi": "टिप वाले अंकल",
+  "where": "RANKS[].n ~L1978-1985; #o-rank, share card, captions {rank}",
+  "vars": [],
+  "note": "Share card fits rank via fitFont at 84px/960px"
+ },
+ "rank_tipwala_roast": {
+  "hinglish": "Har crash ke baad nayi tip: \"beta long term hai.\"",
+  "en": "A new tip after every crash: \"it's long term, kid.\"",
+  "hi": "हर क्रैश के बाद नई टिप: \"बेटा, लॉन्ग टर्म है।\"",
+  "where": "RANKS[].r ~L1978-1985; #o-roast, share card (2 lines max, wrapText)",
+  "vars": []
+ },
+ "rank_dabba_name": {
+  "hinglish": "Dabba Trader",
+  "en": "Bag Holder",
+  "hi": "डब्बा ट्रेडर",
+  "where": "RANKS[].n ~L1978-1985; #o-rank, share card, captions {rank}",
+  "vars": [],
+  "note": "Share card fits rank via fitFont at 84px/960px"
+ },
+ "rank_dabba_roast": {
+  "hinglish": "Itna red toh Diwali ki lights bhi nahi hoti.",
+  "en": "Even Diwali lights aren't this red.",
+  "hi": "इतना रेड तो दिवाली की लाइट्स भी नहीं होतीं।",
+  "where": "RANKS[].r ~L1978-1985; #o-roast, share card (2 lines max, wrapText)",
+  "vars": []
+ },
+ "rank_whatsapp_name": {
+  "hinglish": "WhatsApp University Graduate",
+  "en": "WhatsApp University Graduate",
+  "hi": "व्हाट्सऐप यूनिवर्सिटी ग्रेजुएट",
+  "where": "RANKS[].n ~L1978-1985; #o-rank, share card, captions {rank}",
+  "vars": [],
+  "note": "Longest rank; share card fitFont shrinks it. Hindi is ~same length"
+ },
+ "rank_whatsapp_roast": {
+  "hinglish": "Tricks first class, portfolio third class.",
+  "en": "Tricks first class, portfolio third class.",
+  "hi": "ट्रिक्स फ़र्स्ट क्लास, पोर्टफ़ोलियो थर्ड क्लास।",
+  "where": "RANKS[].r ~L1978-1985; #o-roast, share card (2 lines max, wrapText)",
+  "vars": []
+ },
+ "rank_bullrun_name": {
+  "hinglish": "Bull Run Rider",
+  "en": "Bull Run Rider",
+  "hi": "बुल रन राइडर",
+  "where": "RANKS[].n ~L1978-1985; #o-rank, share card, captions {rank}",
+  "vars": [],
+  "note": "Share card fits rank via fitFont at 84px/960px"
+ },
+ "rank_bullrun_roast": {
+  "hinglish": "Stock ne kaam kiya, tune bas gas dabaya. Credit le le.",
+  "en": "The stock did the work, you just hit gas. Take the credit.",
+  "hi": "काम स्टॉक ने किया, तूने बस गैस दबाई। क्रेडिट ले ले।",
+  "where": "RANKS[].r ~L1978-1985; #o-roast, share card (2 lines max, wrapText)",
+  "vars": []
+ },
+ "rank_fd_name": {
+  "hinglish": "FD Hi Sahi Tha",
+  "en": "FD Was Better",
+  "hi": "FD ही सही था",
+  "where": "RANKS[].n ~L1978-1985; #o-rank, share card, captions {rank}",
+  "vars": [],
+  "note": "Share card fits rank via fitFont at 84px/960px"
+ },
+ "rank_fd_roast": {
+  "hinglish": "Itna sideways? Mummy bolti thi FD kara le.",
+  "en": "This sideways? Mom did say just get an FD.",
+  "hi": "इतना साइडवेज़? मम्मी बोलती थीं FD करा ले।",
+  "where": "RANKS[].r ~L1978-1985; #o-roast, share card (2 lines max, wrapText)",
+  "vars": []
+ },
+ "rank_intern_name": {
+  "hinglish": "Intraday Intern",
+  "en": "Intraday Intern",
+  "hi": "इंट्राडे इंटर्न",
+  "where": "RANKS[].n ~L1978-1985; #o-rank, share card, captions {rank}",
+  "vars": [],
+  "note": "Share card fits rank via fitFont at 84px/960px"
+ },
+ "rank_intern_roast": {
+  "hinglish": "Seekh raha hai. Fees market le lega.",
+  "en": "Learning. The market charges fees.",
+  "hi": "सीख रहे हो। फ़ीस मार्केट ले लेगा।",
+  "where": "RANKS[].r ~L1978-1985; #o-roast, share card (2 lines max, wrapText)",
+  "vars": [],
+  "note": "Hinglish 'Seekh raha hai' is masculine 3rd person; Hindi uses 'सीख रहे हो' (plural/respectful, reads neutral)"
+ },
+ "result_title_up": {
+  "hinglish": [
+   "TARGET HIT 🎯",
+   "PROFIT BOOKED 💸",
+   "GREEN CANDLE GANG 💚"
+  ],
+  "en": [
+   "TARGET HIT 🎯",
+   "PROFIT BOOKED 💸",
+   "GREEN CANDLE GANG 💚"
+  ],
+  "hi": [
+   "टारगेट हिट 🎯",
+   "प्रॉफ़िट बुक 💸",
+   "ग्रीन कैंडल गैंग 💚"
+  ],
+  "where": "TITLES_UP ~L1989; #o-title",
+  "vars": []
+ },
+ "result_title_down": {
+  "hinglish": [
+   "SL HIT 🫠",
+   "LOSS BOOKED 📉",
+   "RED DAY, BHAI 🔴"
+  ],
+  "en": [
+   "SL HIT 🫠",
+   "LOSS BOOKED 📉",
+   "RED DAY, BRO 🔴"
+  ],
+  "hi": [
+   "SL हिट 🫠",
+   "लॉस बुक 📉",
+   "रेड डे, भाई 🔴"
+  ],
+  "where": "TITLES_DN ~L1989; #o-title",
+  "vars": []
+ },
+ "result_title_default": {
+  "hinglish": "TARGET HIT",
+  "en": "TARGET HIT",
+  "hi": "टारगेट हिट",
+  "where": "#o-title static ~L378",
+  "vars": []
+ },
+ "result_asli_badge": {
+  "hinglish": "🔥 Asli Trader · ×1.5 pts",
+  "en": "🔥 Pro Trader · ×1.5 pts",
+  "hi": "🔥 असली ट्रेडर · ×1.5 pts",
+  "where": "#o-asli ~L381",
+  "vars": []
+ },
+ "result_sub_daily_prefix": {
+  "hinglish": "Daily Ride #{n} · ",
+  "en": "Daily Ride #{n} · ",
+  "hi": "डेली राइड #{n} · ",
+  "where": "finish() #o-sub ~L2002",
+  "vars": [
+   "n"
+  ]
+ },
+ "result_sub": {
+  "hinglish": "You rode {name} ({period}) to the close.",
+  "en": "You rode {name} ({period}) to the close.",
+  "hi": "तुमने {name} ({period}) को क्लोज़ तक राइड किया।",
+  "where": "finish() #o-sub ~L2003",
+  "vars": [
+   "name",
+   "period"
+  ],
+  "note": "Hinglish is English today (kept unchanged). Optional Hinglish: 'Tumne {name} ({period}) close tak ride kiya.' period is raw 3M/6M/1Y (+smooth suffix)"
+ },
+ "result_sub_smooth": {
+  "hinglish": ", smooth",
+  "en": ", smooth",
+  "hi": ", स्मूद",
+  "where": "finish() #o-sub (inside parentheses, rarely used)",
+  "vars": []
+ },
+ "result_sub_live": {
+  "hinglish": " Real NSE data.",
+  "en": " Real NSE data.",
+  "hi": " असली NSE डेटा।",
+  "where": "finish() #o-sub ~L2004",
+  "vars": []
+ },
+ "result_stat_time": {
+  "hinglish": "Time",
+  "en": "Time",
+  "hi": "टाइम",
+  "where": ".stat ~L384",
+  "vars": []
+ },
+ "result_stat_flips": {
+  "hinglish": "Backflips",
+  "en": "Backflips",
+  "hi": "बैकफ़्लिप",
+  "where": ".stat ~L385",
+  "vars": []
+ },
+ "result_stat_combo": {
+  "hinglish": "Best combo",
+  "en": "Best combo",
+  "hi": "बेस्ट कॉम्बो",
+  "where": ".stat ~L386",
+  "vars": []
+ },
+ "result_stat_price": {
+  "hinglish": "Aakhri bhav",
+  "en": "Closing price",
+  "hi": "आख़िरी भाव",
+  "where": ".stat ~L387",
+  "vars": [],
+  "note": "EN 13 chars vs 11; 3-col grid at 12.5px, OK"
+ },
+ "result_stat_pnl": {
+  "hinglish": "P&amp;L on ₹1L",
+  "en": "P&amp;L on ₹1L",
+  "hi": "₹1L पे P&amp;L",
+  "where": ".stat ~L388 (HTML entity)",
+  "vars": []
+ },
+ "result_stat_best": {
+  "hinglish": "Best",
+  "en": "Best",
+  "hi": "बेस्ट",
+  "where": ".stat ~L389",
+  "vars": []
+ },
+ "result_combo_val": {
+  "hinglish": "×{streak} · {trick}",
+  "en": "×{streak} · {trick}",
+  "hi": "×{streak} · {trick}",
+  "where": "finish() #o-streak",
+  "vars": [
+   "streak",
+   "trick"
+  ],
+  "note": "' · {trick}' only if a named trick landed; trick = toast_trick_* name"
+ },
+ "result_best_val": {
+  "hinglish": "{pts} pts",
+  "en": "{pts} pts",
+  "hi": "{pts} pts",
+  "where": "finish() #o-best",
+  "vars": [
+   "pts"
+  ]
+ },
+ "result_new_pb": {
+  "hinglish": " · NEW PB 🔥",
+  "en": " · NEW BEST 🔥",
+  "hi": " · नया बेस्ट 🔥",
+  "where": "finish() #o-best",
+  "vars": []
+ },
+ "result_plain": {
+  "hinglish": "₹1 lakh lagaye → ₹{amount} <b class=\"{cls}\">bache</b>",
+  "en": "Put in ₹1 lakh → <b class=\"{cls}\">₹{amount} left</b>",
+  "hi": "₹1 लाख लगाए → ₹{amount} <b class=\"{cls}\">बचे</b>",
+  "where": "finish() #o-plain innerHTML ~L2014",
+  "vars": [
+   "amount",
+   "cls"
+  ],
+  "note": "cls = up|down. EN moves ₹{amount} inside the <b> because the English verb comes after the number"
+ },
+ "result_share_btn": {
+  "hinglish": "📸 Flex karo",
+  "en": "📸 Flex it",
+  "hi": "📸 फ़्लेक्स करो",
+  "where": "#o-share ~L393",
+  "vars": []
+ },
+ "result_retry_btn": {
+  "hinglish": "🔁 Dobara khelo",
+  "en": "🔁 Play again",
+  "hi": "🔁 दोबारा खेलो",
+  "where": "#o-retry ~L394",
+  "vars": []
+ },
+ "share_caption_ride": {
+  "hinglish": "Maine {sym} ke chart pe {ride}. Rank: {rank}. Tu kar ke dikha 😏",
+  "en": "I {ride} on the {sym} chart. Rank: {rank}. Beat that 😏",
+  "hi": "मैंने {sym} के चार्ट पे {ride}। रैंक: {rank}। तू करके दिखा 😏",
+  "where": "caption() pool ~L2072",
+  "vars": [
+   "sym",
+   "ride",
+   "rank"
+  ]
+ },
+ "share_ride_bike": {
+  "hinglish": "bike chalayi",
+  "en": "rode a bike",
+  "hi": "बाइक चलाई",
+  "where": "caption() v.ride ~L2075",
+  "vars": [],
+  "note": "Hindi verb agrees with vehicle gender: बाइक/साइकिल feminine, ऑटो masculine"
+ },
+ "share_ride_auto": {
+  "hinglish": "auto chalaya",
+  "en": "drove an auto",
+  "hi": "ऑटो चलाया",
+  "where": "caption() v.ride",
+  "vars": []
+ },
+ "share_ride_cycle": {
+  "hinglish": "cycle chalayi",
+  "en": "rode a cycle",
+  "hi": "साइकिल चलाई",
+  "where": "caption() v.ride",
+  "vars": []
+ },
+ "share_caption_stats": {
+  "hinglish": "{pts} points, {flips} backflips, 0 financial advice. 🏍️📈",
+  "en": "{pts} points, {flips} backflips, 0 financial advice. 🏍️📈",
+  "hi": "{pts} पॉइंट्स, {flips} बैकफ़्लिप, 0 फ़ाइनेंशियल सलाह। 🏍️📈",
+  "where": "caption() pool ~L2072",
+  "vars": [
+   "pts",
+   "flips"
+  ],
+  "note": "No plural handling for 1 flip in any language today"
+ },
+ "share_caption_daily": {
+  "hinglish": "DalalRider Daily #{n}: {rank}. Aaj ka chart mera tha.",
+  "en": "DalalRider Daily #{n}: {rank}. Today's chart was mine.",
+  "hi": "DalalRider डेली #{n}: {rank}। आज का चार्ट मेरा था।",
+  "where": "caption() ~L2073 (daily only)",
+  "vars": [
+   "n",
+   "rank"
+  ]
+ },
+ "share_caption_profit": {
+  "hinglish": "Market se {pnl} nikaal liye. Bhai ne bola tha 📈",
+  "en": "Took {pnl} off the market. Told you so 📈",
+  "hi": "मार्केट से {pnl} निकाल लिए। भाई ने बोला था 📈",
+  "where": "caption() ~L2074 (p>0)",
+  "vars": [
+   "pnl"
+  ]
+ },
+ "share_caption_loss": {
+  "hinglish": "{sym} ne mujhe {pnl} ka chuna lagaya 😭 Tera turn.",
+  "en": "{sym} just took {pnl} off me 😭 Your turn.",
+  "hi": "{sym} ने मुझे {pnl} का चूना लगाया 😭 तेरी बारी।",
+  "where": "caption() ~L2074 (p<=0)",
+  "vars": [
+   "sym",
+   "pnl"
+  ]
+ },
+ "share_link_suffix": {
+  "hinglish": "(not financial advice, just vibes)",
+  "en": "(not financial advice, just vibes)",
+  "hi": "(फ़ाइनेंशियल सलाह नहीं, बस वाइब्स)",
+  "where": "shareRun() share text ~L2133",
+  "vars": [],
+  "note": "Appended after the URL in shared text"
+ },
+ "share_chip_daily": {
+  "hinglish": "Daily Ride #{n} · {date}",
+  "en": "Daily Ride #{n} · {date}",
+  "hi": "डेली राइड #{n} · {date}",
+  "where": "makeCard() chip ~L2086",
+  "vars": [
+   "n",
+   "date"
+  ],
+  "note": "date = day + short month from toLocaleString('en-IN'); use 'hi-IN' for Hindi"
+ },
+ "share_chip_free": {
+  "hinglish": "{sym} · {period}",
+  "en": "{sym} · {period}",
+  "hi": "{sym} · {period}",
+  "where": "makeCard() chip ~L2086",
+  "vars": [
+   "sym",
+   "period"
+  ]
+ },
+ "share_chip_asli": {
+  "hinglish": " · ASLI ×1.5",
+  "en": " · PRO ×1.5",
+  "hi": " · असली ×1.5",
+  "where": "makeCard() chip ~L2086",
+  "vars": []
+ },
+ "share_close_label": {
+  "hinglish": "{price} ▸ close",
+  "en": "{price} ▸ close",
+  "hi": "{price} ▸ क्लोज़",
+  "where": "makeCard() ~L2107",
+  "vars": [
+   "price"
+  ]
+ },
+ "share_cell_pnl": {
+  "hinglish": "P&L on ₹1L",
+  "en": "P&L on ₹1L",
+  "hi": "₹1L पे P&L",
+  "where": "makeCard() cells ~L2109",
+  "vars": [],
+  "note": "Canvas, code calls toUpperCase() (no-op on Devanagari)"
+ },
+ "share_cell_points": {
+  "hinglish": "points",
+  "en": "points",
+  "hi": "पॉइंट्स",
+  "where": "makeCard() cells ~L2109",
+  "vars": []
+ },
+ "share_cell_flips": {
+  "hinglish": "backflips",
+  "en": "backflips",
+  "hi": "बैकफ़्लिप",
+  "where": "makeCard() cells ~L2109",
+  "vars": []
+ },
+ "share_cell_time": {
+  "hinglish": "time",
+  "en": "time",
+  "hi": "टाइम",
+  "where": "makeCard() cells ~L2109",
+  "vars": []
+ },
+ "share_footer": {
+  "hinglish": "Not financial advice. Just vibes.",
+  "en": "Not financial advice. Just vibes.",
+  "hi": "फ़ाइनेंशियल सलाह नहीं। बस वाइब्स।",
+  "where": "makeCard() footer ~L2128",
+  "vars": []
+ },
+ "tut_gas_auto": {
+  "hinglish": "GAS auto hai, chart pe chadho ⬆️",
+  "en": "GAS is on auto, climb the chart ⬆️",
+  "hi": "गैस ऑटो है, चार्ट पे चढ़ो ⬆️",
+  "where": "tutTick() tips[0] ~L2837",
+  "vars": []
+ },
+ "tut_gas_touch": {
+  "hinglish": "GAS dabao, chart pe chadho ⬆️",
+  "en": "Hold GAS, climb the chart ⬆️",
+  "hi": "गैस दबाओ, चार्ट पे चढ़ो ⬆️",
+  "where": "tutTick() tips[0] ~L2837",
+  "vars": []
+ },
+ "tut_gas_key": {
+  "hinglish": "GAS dabao (↑), chart pe chadho ⬆️",
+  "en": "Hold GAS (↑), climb the chart ⬆️",
+  "hi": "गैस दबाओ (↑), चार्ट पे चढ़ो ⬆️",
+  "where": "tutTick() tips[0] ~L2837",
+  "vars": []
+ },
+ "tut_flip_touch": {
+  "hinglish": "Hawa mein ⟲ = backflip = paisa",
+  "en": "In the air, ⟲ = backflip = money",
+  "hi": "हवा में ⟲ = बैकफ़्लिप = पैसा",
+  "where": "tutTick() tips[1] ~L2838",
+  "vars": []
+ },
+ "tut_flip_key": {
+  "hinglish": "Hawa mein ← = backflip = paisa",
+  "en": "In the air, ← = backflip = money",
+  "hi": "हवा में ← = बैकफ़्लिप = पैसा",
+  "where": "tutTick() tips[1] ~L2838",
+  "vars": []
+ },
+ "tut_crash": {
+  "hinglish": "Ulta gire toh stop loss 💀",
+  "en": "Land upside down = stop loss 💀",
+  "hi": "उल्टा गिरे तो स्टॉप लॉस 💀",
+  "where": "tutTick() tips[2] ~L2838",
+  "vars": [],
+  "note": "EN 120% of Hinglish, toast wraps"
+ },
+ "flag_rocket": {
+  "hinglish": "ROCKET +{pct}%",
+  "en": "ROCKET +{pct}%",
+  "hi": "रॉकेट +{pct}%",
+  "where": "draw() event flags ~L2615",
+  "vars": [
+   "pct"
+  ],
+  "note": "Canvas, 11px ui-monospace. Code appends emoji when CANVAS_EMOJI. pct has 1 decimal"
+ },
+ "flag_pump": {
+  "hinglish": "PUMP +{pct}%",
+  "en": "PUMP +{pct}%",
+  "hi": "पंप +{pct}%",
+  "where": "draw() event flags ~L2615",
+  "vars": [
+   "pct"
+  ]
+ },
+ "flag_bloodbath": {
+  "hinglish": "BLOODBATH −{pct}%",
+  "en": "BLOODBATH −{pct}%",
+  "hi": "ब्लडबाथ −{pct}%",
+  "where": "draw() event flags ~L2615",
+  "vars": [
+   "pct"
+  ]
+ },
+ "flag_ouch": {
+  "hinglish": "OUCH −{pct}%",
+  "en": "OUCH −{pct}%",
+  "hi": "उफ़्फ़ −{pct}%",
+  "where": "draw() event flags ~L2615",
+  "vars": [
+   "pct"
+  ]
+ },
+ "flag_gap_up": {
+  "hinglish": "GAP UP",
+  "en": "GAP UP",
+  "hi": "गैप अप",
+  "where": "draw() gap labels ~L2627",
+  "vars": [],
+  "note": "Canvas 13px Baloo 2; emoji appended by code"
+ },
+ "flag_gap_down": {
+  "hinglish": "GAP DOWN",
+  "en": "GAP DOWN",
+  "hi": "गैप डाउन",
+  "where": "draw() gap labels ~L2627",
+  "vars": []
+ },
+ "flag_bottom": {
+  "hinglish": "BOTTOM (probably)",
+  "en": "BOTTOM (probably)",
+  "hi": "बॉटम (शायद)",
+  "where": "draw() min label ~L2596",
+  "vars": [],
+  "note": "Canvas 11px monospace"
+ },
+ "flag_ath": {
+  "hinglish": "ATH*",
+  "en": "ATH*",
+  "hi": "ATH*",
+  "where": "draw() max label ~L2597",
+  "vars": [],
+  "note": "All-time-high abbreviation, keep"
+ },
+ "flag_ath_note": {
+  "hinglish": "*iss chart ka",
+  "en": "*on this chart",
+  "hi": "*इस चार्ट का",
+  "where": "draw() max label ~L2598",
+  "vars": [],
+  "note": "Canvas 9px monospace: Devanagari at 9px is borderline, bump to 11px for hi"
+ },
+ "insight_intro_1": {
+  "hinglish": "{sym} ka safar",
+  "en": "{sym}'s ride",
+  "hi": "{sym} का सफ़र",
+  "where": "insightsFor() intro line 1 ~L870",
+  "vars": [
+   "sym"
+  ],
+  "note": "Hoarding is 150-220px wide, 12-17px Baloo 2, no wrapping: keep every line short"
+ },
+ "insight_intro_2": {
+  "hinglish": "Aaj ka bhav {price}",
+  "en": "Today: {price}",
+  "hi": "आज का भाव {price}",
+  "where": "insightsFor() intro line 2",
+  "vars": [
+   "price"
+  ]
+ },
+ "insight_intro_3": {
+  "hinglish": "{span} mein {pct}%",
+  "en": "{pct}% in {span}",
+  "hi": "{span} में {pct}%",
+  "where": "insightsFor() intro line 3",
+  "vars": [
+   "span",
+   "pct"
+  ],
+  "note": "pct includes sign (+/−) and 0 decimals"
+ },
+ "insight_span_1y": {
+  "hinglish": "Saal bhar",
+  "en": "a year",
+  "hi": "साल भर",
+  "where": "insightsFor() span (n>=200)",
+  "vars": [],
+  "note": "Capitalised in Hinglish/Hindi because it starts the line; EN sits at the end, lowercase"
+ },
+ "insight_span_6m": {
+  "hinglish": "6 mahine",
+  "en": "6 months",
+  "hi": "6 महीने",
+  "where": "insightsFor() span (n>=120)",
+  "vars": []
+ },
+ "insight_span_3m": {
+  "hinglish": "3 mahine",
+  "en": "3 months",
+  "hi": "3 महीने",
+  "where": "insightsFor() span",
+  "vars": []
+ },
+ "insight_drop_1": {
+  "hinglish": "Yahan {date} ko",
+  "en": "Here, on {date}",
+  "hi": "यहाँ {date} को",
+  "where": "insightsFor() drop line 1",
+  "vars": [
+   "date"
+  ],
+  "note": "date = day + month from MON (use misc_months)"
+ },
+ "insight_drop_2": {
+  "hinglish": "{pct}% gira tha 💀",
+  "en": "it fell {pct}% 💀",
+  "hi": "{pct}% गिरा था 💀",
+  "where": "insightsFor() drop line 2",
+  "vars": [
+   "pct"
+  ],
+  "note": "pct includes leading − sign"
+ },
+ "insight_drop_3": {
+  "hinglish": "Sambhal ke",
+  "en": "Careful",
+  "hi": "संभल के",
+  "where": "insightsFor() drop line 3",
+  "vars": []
+ },
+ "insight_high_52w": {
+  "hinglish": "52-week high",
+  "en": "52-week high",
+  "hi": "52-वीक हाई",
+  "where": "insightsFor() high line 1 (1Y)",
+  "vars": []
+ },
+ "insight_high_top": {
+  "hinglish": "Is safar ka top",
+  "en": "This ride's peak",
+  "hi": "इस सफ़र का टॉप",
+  "where": "insightsFor() high line 1 (3M/6M)",
+  "vars": []
+ },
+ "insight_high_2": {
+  "hinglish": "aage hai 🚀",
+  "en": "is up ahead 🚀",
+  "hi": "आगे है 🚀",
+  "where": "insightsFor() high line 2",
+  "vars": []
+ },
+ "insight_low_1": {
+  "hinglish": "Bottom yahi tha…",
+  "en": "This was the bottom…",
+  "hi": "बॉटम यही था…",
+  "where": "insightsFor() low line 1",
+  "vars": []
+ },
+ "insight_low_2": {
+  "hinglish": "shayad",
+  "en": "probably",
+  "hi": "शायद",
+  "where": "insightsFor() low line 2",
+  "vars": []
+ },
+ "insight_streak_1": {
+  "hinglish": "Lagatar {n} din hara 🟢",
+  "en": "{n} green days straight 🟢",
+  "hi": "लगातार {n} दिन हरा 🟢",
+  "where": "insightsFor() streak line 1",
+  "vars": [
+   "n"
+  ],
+  "note": "EN 117% of Hinglish, tight on the 150px short-screen hoarding"
+ },
+ "insight_streak_2": {
+  "hinglish": "Bull run shuru",
+  "en": "Bull run's on",
+  "hi": "बुल रन शुरू",
+  "where": "insightsFor() streak line 2",
+  "vars": []
+ },
+ "insight_chai_1": {
+  "hinglish": "Sideways market",
+  "en": "Sideways market",
+  "hi": "साइडवेज़ मार्केट",
+  "where": "insightsFor() chai line 1",
+  "vars": []
+ },
+ "insight_chai_2": {
+  "hinglish": "Chai break ☕",
+  "en": "Chai break ☕",
+  "hi": "चाय ब्रेक ☕",
+  "where": "insightsFor() chai line 2",
+  "vars": [],
+  "note": "'chai' is common in English, kept"
+ },
+ "misc_spice_levels": {
+  "hinglish": [
+   "Aasaan",
+   "Thoda teekha",
+   "Full teekha"
+  ],
+  "en": [
+   "Easy",
+   "Bit spicy",
+   "Extra spicy"
+  ],
+  "hi": [
+   "आसान",
+   "थोड़ा तीखा",
+   "फुल तीखा"
+  ],
+  "where": "SPICE ~L719 (index 1..3; SPICE[0] is ''), #d-badge, card aria-label",
+  "vars": []
+ },
+ "misc_months": {
+  "hinglish": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ],
+  "en": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ],
+  "hi": [
+   "जन",
+   "फ़र",
+   "मार्च",
+   "अप्रैल",
+   "मई",
+   "जून",
+   "जुला",
+   "अग",
+   "सित",
+   "अक्टू",
+   "नव",
+   "दिस"
+  ],
+  "where": "MON ~L718: ticket date, insight dates, milestone stones (11px canvas, 34px wide)",
+  "vars": [],
+  "note": "Stones are 34px wide: Hindi short forms chosen to fit"
+ },
+ "misc_page_title": {
+  "hinglish": "DalalRider — Ride any Indian stock chart",
+  "en": "DalalRider — Ride any Indian stock chart",
+  "hi": "DalalRider — किसी भी इंडियन स्टॉक चार्ट पे राइड करो",
+  "where": "<title>, og/twitter title, closeSheet() navTo",
+  "vars": [],
+  "note": "Hindi is 140%; fine for a tab title"
+ },
+ "misc_meta_desc": {
+  "hinglish": "Motocross meets Dalal Street. Ride real NIFTY 50 charts on a motocross bike. Backflip over crashes, wheelie through bull runs.",
+  "en": "Motocross meets Dalal Street. Ride real NIFTY 50 charts on a motocross bike. Backflip over crashes, wheelie through bull runs.",
+  "hi": "मोटोक्रॉस मिला दलाल स्ट्रीट से। असली NIFTY 50 चार्ट पे मोटोक्रॉस बाइक चलाओ। क्रैश पे बैकफ़्लिप, बुल रन में व्हीली।",
+  "where": "meta description ~L7 (og/twitter variants shorter)",
+  "vars": []
+ },
+ "misc_og_image_alt": {
+  "hinglish": "DalalRider: an auto-rickshaw riding a stock chart at night",
+  "en": "DalalRider: an auto-rickshaw riding a stock chart at night",
+  "hi": "DalalRider: रात में स्टॉक चार्ट पे दौड़ता ऑटो-रिक्शा",
+  "where": "og:image:alt ~L15",
+  "vars": []
+ }
+}
