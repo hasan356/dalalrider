@@ -629,7 +629,7 @@ async function loadAll(){
 
   const liveCount=SYMBOLS.filter(s=>DATA[s.y]&&DATA[s.y].live).length;
   $("datastatus").innerHTML=liveCount>0
-    ? '<span style="color:var(--bull)">●</span> live NSE data · '+liveCount+"/"+SYMBOLS.length+" symbols (Yahoo Finance, 1Y daily)"
+    ? '<span style="color:var(--bull)">●</span> asli NSE charts · '+liveCount+"/"+SYMBOLS.length+" stocks live"
     : '<span style="color:var(--gold)">●</span> Demo charts chal rahe hain (live data nahi mila)';
 }
 
@@ -1747,8 +1747,8 @@ function landScore(air,rot){
     else if(nf>=2)named="DOUBLE DHAMAKA";    // double flip
     else if(bike.nosInAir)named="NITRO PALTI";// flip on the gas
     else if(air>2)named="MULTIBAGGER";        // flip + huge hang time
-    if(named){bestCombo=named;award(p+150,named+" "+(nf>1?nf+"× ":"")+"PALTI",true);}
     if((named||nf>=2)&&trickN++<3)track("big_trick",{name:named||"BACKFLIP",flips:nf});
+    if(named){bestCombo=named;award(p+150,named+" "+(nf>1?nf+"× ":"")+"PALTI",true);}
     else award(p,(nf>1?nf+"× ":"")+"BACKFLIP",false);
   }else if(air>1.6){award(120,"DIAMOND HANDS AIR",false);}
   else if(air>0.5){award(Math.round(air*18),"BIG AIR",false);}
