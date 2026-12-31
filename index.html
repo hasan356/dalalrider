@@ -59,6 +59,28 @@
   .src{font-size:9px;letter-spacing:1px;margin-top:8px;color:var(--dim)}
   .src.live{color:var(--bull)} .src.sim{color:var(--gold)}
   .hint{margin-top:26px;color:var(--dim);font-size:11px;line-height:2.2}
+  /* one-tap play */
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin:4px 0 16px}
+  .cta button{font-family:inherit;cursor:pointer;border:none;border-radius:14px;transition:transform .12s,box-shadow .12s}
+  .cta button:active{transform:scale(.97)}
+  .cta-main{flex:2 1 260px;background:linear-gradient(135deg,var(--bull),#21b8c9);color:#06201a;
+    padding:16px 22px;text-align:left;display:flex;flex-direction:column;gap:4px;
+    box-shadow:0 8px 30px rgba(53,224,161,.25)}
+  .cta-main:hover{box-shadow:0 10px 38px rgba(53,224,161,.4);transform:translateY(-1px)}
+  .cta-main .cta-t{font-size:19px;font-weight:700}
+  .cta-main small{font-size:11px;opacity:.75;letter-spacing:.5px}
+  .cta-main:disabled,.cta-alt:disabled{opacity:.6;cursor:wait}
+  .cta-alt{flex:1 1 150px;background:var(--card);color:var(--ink);border:1px solid var(--line)!important;
+    font-size:15px;font-weight:700;padding:16px}
+  .cta-alt:hover{border-color:var(--nitro)!important}
+  .prefs{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 26px}
+  #detail .prefs{margin:20px 0 0}
+  .plbl{font-size:11px;color:var(--dim);letter-spacing:1px}
+  .seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px}
+  .vbtn{background:none;border:none;color:var(--dim);font-family:inherit;font-size:13px;padding:7px 12px;
+    border-radius:7px;cursor:pointer}
+  .vbtn.on{background:#24242e;color:var(--ink)}
+  .sec{font-size:11px;letter-spacing:2px;color:var(--dim);text-transform:uppercase;margin-bottom:12px}
 
   /* ================= DETAIL ================= */
   #detail{position:fixed;inset:0;z-index:29;background:var(--bg);overflow-y:auto;padding:30px 20px 60px}
@@ -98,9 +120,8 @@
   #hud-tl .row1{color:var(--dim);font-size:13px;letter-spacing:2px}
   #hud-tl .row2{font-size:30px;font-weight:700;margin-top:4px}
   #hud-tl .row2 small{font-size:12px;color:var(--dim);font-weight:400;margin-left:4px}
-  #hud-tl .row3{font-size:13px;color:var(--dim);margin-top:6px}
-  #hud-tl .row3 span{color:var(--nitro)}
-  #hud-tl .row4{font-size:13px;margin-top:4px}
+  #hud-tl .row3{font-size:15px;margin-top:4px}
+  #hud-tl .row4{font-size:12px;color:var(--dim);margin-top:4px}
   #hud-tc{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:10;text-align:center;pointer-events:none}
   #timer{font-size:34px;font-weight:700;letter-spacing:1px}
   .nwrap{position:relative;display:flex;justify-content:center}
@@ -117,25 +138,64 @@
   #legend .l{display:flex;justify-content:space-between;gap:18px}
   #brand{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);color:#2ea886;font-size:13px;
     letter-spacing:1px;z-index:9;pointer-events:none}
-  #toast{position:fixed;top:22%;left:50%;transform:translateX(-50%);z-index:12;pointer-events:none;
-    font-size:clamp(18px,4vw,30px);font-weight:700;color:var(--gold);opacity:0;transition:opacity .18s;
-    white-space:nowrap;text-shadow:0 0 18px rgba(232,179,75,.35)}
+  #toast{position:fixed;top:20%;left:50%;z-index:26;pointer-events:none;max-width:86vw;
+    white-space:normal;text-align:center;line-height:1.15;
+    font:800 clamp(16px,4.2vw,28px)/1.15 system-ui,sans-serif;letter-spacing:.5px;
+    padding:.35em .7em;border-radius:12px;border:3px solid #fff;color:#111;background:var(--gold);
+    box-shadow:0 4px 0 rgba(0,0,0,.45);opacity:0;transform:translateX(-50%) rotate(-3deg) scale(.6);
+    transition:opacity .12s,transform .18s cubic-bezier(.3,1.6,.5,1)}
+  #toast.on{opacity:1;transform:translateX(-50%) rotate(var(--r,-3deg)) scale(1)}
+  #toast.crash{background:#f1535e;color:#fff} #toast.ambient{background:#35e0a1}
+  @media (max-height:500px){#toast{font-size:18px;top:24%}}   /* phone landscape: keep the sticker off the bike */
+  .disc{font-size:11px;color:var(--dim);margin:-6px 0 18px}
   #overlay{position:fixed;inset:0;z-index:25;display:none;align-items:center;justify-content:center;
-    background:rgba(10,10,14,.78);backdrop-filter:blur(3px)}
-  .ocard{background:#121218;border:1px solid #23232d;border-radius:10px;padding:26px 30px;width:min(360px,90vw)}
+    background:rgba(10,10,14,.62);backdrop-filter:blur(3px);overflow-y:auto}
+  .ocard{background:#121218;border:1px solid #23232d;border-radius:10px;padding:26px 30px;width:min(420px,92vw)}
   .ocard h2{font-size:22px;letter-spacing:1px}
   .ocard .sub{color:var(--dim);font-size:11px;margin:6px 0 16px;line-height:1.6}
   .stat{display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px dashed #22222b}
-  .stat:last-of-type{border:none}
-  .btnrow{display:flex;gap:10px;margin-top:18px}
+  .stat.last{border:none}
+  .ocard .big{font-family:var(--display,Georgia,serif);font-size:56px;line-height:1;margin-top:10px;color:var(--ink)}
+  .ocard .big small{font-size:16px;color:var(--dim);margin-left:6px;font-family:inherit}
+  .ocard .plain{font-size:13px;margin-top:8px;color:var(--ink)}
+  .ocard .rank{color:var(--gold);font-size:22px;font-weight:700;margin-top:4px;line-height:1.2}
+  .ocard .roast{color:var(--dim);font-size:13px;margin-top:4px;line-height:1.4}
+  .btn.sh{background:var(--card);border-color:var(--gold);color:var(--gold);font-weight:700}
+  @media (max-height:500px){   /* phone landscape: results fit without scrolling */
+    .ocard{width:min(620px,94vw);padding:14px 22px}
+    .ocard h2{font-size:18px} .ocard .rank{font-size:18px;margin-top:2px} .ocard .roast{margin-top:2px}
+    .ocard .big{font-size:40px;margin-top:4px} .ocard .plain{margin-top:5px}
+    .ocard .sub{margin:4px 0 6px}
+    .stats{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+    .stat{padding:4px 0} .btnrow{margin-top:10px} .btnrow #o-share{flex:1}
+  }
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  #o-share{flex:1 0 100%}   /* share gets its own row; Home + retry share the next */
   .btn{flex:1;border:1px solid #2a2a35;background:#1a1a22;color:var(--ink);border-radius:6px;
     padding:11px;font-size:12px;font-family:inherit;cursor:pointer;letter-spacing:1px}
   .btn.go{background:var(--nitro);border-color:var(--nitro);color:#160c06;font-weight:700}
-  #touch{position:fixed;bottom:0;left:0;right:0;display:none;justify-content:space-between;
-    padding:0 14px 16px;z-index:10}
-  .tg{display:flex;gap:10px}
-  .tbtn{width:66px;height:66px;border-radius:50%;border:1px solid #2a2a35;background:rgba(18,18,24,.7);
-    color:var(--ink);font-size:13px;display:flex;align-items:center;justify-content:center;user-select:none}
+  #touch{position:fixed;bottom:0;left:0;right:0;display:none;justify-content:space-between;align-items:flex-end;
+    padding:0 8px 14px;z-index:10}
+  .tg{display:flex;gap:8px;align-items:flex-end}
+  .tbtn{width:clamp(54px,16vw,80px);height:clamp(54px,16vw,80px);border-radius:50%;border:1px solid var(--line);
+    background:rgba(18,18,24,.7);color:var(--ink);font-size:20px;line-height:1;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;user-select:none;-webkit-user-select:none}
+  .tbtn small{font-size:10px;font-weight:700;letter-spacing:1px;margin-top:4px}
+  .tbtn.big{width:clamp(66px,19vw,88px);height:clamp(66px,19vw,88px)}
+  .tpill{position:absolute;right:8px;bottom:calc(clamp(66px,19vw,88px) + 24px);background:rgba(18,18,24,.85);
+    border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:7px 12px;font-family:inherit;
+    font-size:11px;font-weight:700;letter-spacing:1px}
+  .tpill.on{border-color:var(--bull);color:var(--bull)}
+  @media (max-aspect-ratio:1/1){   /* portrait HUD: timer right, no minimap, symbol on its own row */
+    #minimap{display:none}
+    #hud-tc{left:auto;right:14px;top:14px;transform:none;text-align:right}
+    #timer{font-size:24px} #nitrobar{width:96px} .nwrap{justify-content:flex-end}
+    #hud-tl{left:14px;top:14px;max-width:calc(100vw - 140px)}
+    #hud-tl .row1{font-size:11px;letter-spacing:1px}
+  }
+  @media (max-width:420px){   /* results buttons stay on one line */
+    .ocard{padding:22px 18px} .btn{letter-spacing:0;padding:11px 6px}
+  }
   .tbtn:active{background:var(--nitro);color:#160c06}
   #h-streak{color:var(--nitro);font-size:16px;font-weight:700;letter-spacing:1px;
     text-shadow:0 0 12px rgba(255,122,60,.5)}
@@ -152,8 +212,25 @@
 <div id="home">
   <div class="wrap">
     <div class="logo"><span class="a">Dalal</span><span class="b">Rider</span></div>
-    <div class="tag">Ride real <b>NIFTY 50</b> charts on a motocross bike. Pick a heavyweight, pick a timeframe, twist the throttle.</div>
+    <div class="tag">Real <b>NIFTY 50</b> charts. Ek gaadi. Zero stop loss. Chart pe ride karo, P&amp;L pe roast khao.</div>
     <div id="datastatus"><span class="dot"></span>fetching live NSE data…</div>
+    <div class="cta">
+      <button id="play-daily" class="cta-main">
+        <span class="cta-t">▶ Play today's ride</span>
+        <small id="daily-lbl">Daily Ride</small>
+      </button>
+      <button id="play-random" class="cta-alt">🎲 Random chart</button>
+    </div>
+    <div class="disc">Not SEBI registered. Not financial advice. Just vibes. 🏍️</div>
+    <div class="prefs">
+      <span class="plbl">Ride with</span>
+      <div class="seg">
+        <button class="vbtn" data-v="bike">🏍️ Bike</button>
+        <button class="vbtn" data-v="auto">🛺 Auto</button>
+        <button class="vbtn" data-v="cycle">🚲 Cycle</button>
+      </div>
+    </div>
+    <div class="sec">or pick a stock</div>
     <div id="cards"></div>
     <div class="hint">
       <kbd>↑</kbd> gas &nbsp; <kbd>←</kbd> wheelie / flip &nbsp; <kbd>→</kbd> nose dive &nbsp;
@@ -186,7 +263,15 @@
       <div class="scard"><div class="l">MAX SLOPE</div><div class="v" id="s-slope">—</div></div>
       <div class="scard"><div class="l">PERIOD</div><div class="v" id="s-period">1Y</div></div>
     </div>
-    <button id="ride">Ride this chart</button>
+    <div class="prefs">
+      <span class="plbl">Ride with</span>
+      <div class="seg">
+        <button class="vbtn" data-v="bike">🏍️ Bike</button>
+        <button class="vbtn" data-v="auto">🛺 Auto</button>
+        <button class="vbtn" data-v="cycle">🚲 Cycle</button>
+      </div>
+    </div>
+    <button id="ride">▶ Ride this chart</button>
     <div id="d-note"></div>
   </div>
 </div>
@@ -194,8 +279,8 @@
 <!-- ============ GAME HUD ============ -->
 <div id="hud-tl" class="hide">
   <div class="row1" id="h-sym">NIFTY · 1Y</div>
-  <div class="row2"><span id="h-pts">0</span><small>pts</small> <span id="h-streak"></span></div>
-  <div class="row3">Air: <span id="h-air">0.0s</span></div>
+  <div class="row2" id="h-pnl">+₹0</div>
+  <div class="row3"><span id="h-pts">0</span> pts <span id="h-streak"></span></div>
   <div class="row4" id="h-price">0</div>
 </div>
 <div id="hud-tc" class="hide">
@@ -216,23 +301,31 @@
 <div id="overlay">
   <div class="ocard">
     <h2 id="o-title">TARGET HIT</h2>
+    <div class="big"><span id="o-pts">0</span><small>pts</small></div>
+    <div class="rank" id="o-rank"></div>
+    <div class="roast" id="o-roast"></div>
     <div class="sub" id="o-sub"></div>
+    <div class="stats">
     <div class="stat"><span>time</span><b id="o-time">0:00.0</b></div>
-    <div class="stat"><span>points</span><b id="o-pts">0</b></div>
     <div class="stat"><span>backflips</span><b id="o-flips">0</b></div>
     <div class="stat"><span>best combo</span><b id="o-streak">×1</b></div>
-    <div class="stat"><span>closing price</span><b id="o-price">0</b></div>
+    <div class="stat"><span>aakhri bhav</span><b id="o-price">0</b></div>
     <div class="stat"><span>P&amp;L on ₹1L</span><b id="o-pnl">₹0</b></div>
+    <div class="stat last"><span>best</span><b id="o-best">0 pts</b></div>
+    </div>
+    <div class="plain" id="o-plain"></div>
     <div class="btnrow">
-      <button class="btn" id="o-menu">charts</button>
-      <button class="btn go" id="o-retry">re-enter trade</button>
+      <button class="btn sh" id="o-share">📸 Flex karo</button>
+      <button class="btn hm" id="o-menu" aria-label="Home">🏠<span class="ht"> Home</span></button>
+      <button class="btn go" id="o-retry">🔁 Dobara khelo</button>
     </div>
   </div>
 </div>
 
 <div id="touch">
-  <div class="tg"><div class="tbtn" id="t-left">⟲</div><div class="tbtn" id="t-right">⟳</div></div>
-  <div class="tg"><div class="tbtn" id="t-nitro">NOS</div><div class="tbtn" id="t-jump">JMP</div><div class="tbtn" id="t-gas">GAS</div></div>
+  <button class="tpill" id="t-auto">GAS: AUTO</button>
+  <div class="tg"><div class="tbtn" id="t-left">⟲<small>FLIP</small></div><div class="tbtn" id="t-right">⟳<small>LEAN</small></div></div>
+  <div class="tg"><div class="tbtn" id="t-nitro">⚡<small>BOOST</small></div><div class="tbtn big" id="t-jump">⤒<small>JUMP</small></div><div class="tbtn big" id="t-gas">⬆<small>GAS</small></div></div>
 </div>
 
 <script>
@@ -323,6 +416,21 @@ const SYMBOLS=[
 // runtime store: y -> {dates:[], prices:[], live:bool}
 const DATA={};
 
+// ---------- localStorage cache for fetched series (fast repeat loads) ----------
+// Stock daily closes change at most once a trading day, so we keep live data for a
+// few hours: repeat visits paint instantly and only stale/missing symbols hit network.
+const CACHE_TTL=6*3600*1000;            // 6 hours
+function cacheGet(y){
+  try{
+    const o=JSON.parse(localStorage.getItem("dr_px_"+y)||"null");
+    return (o&&o.prices&&o.prices.length>40)?o:null;   // {t,dates,prices,live}
+  }catch(e){return null;}
+}
+function cachePut(y,d){
+  try{localStorage.setItem("dr_px_"+y,JSON.stringify({t:Date.now(),dates:d.dates,prices:d.prices,live:d.live}));}catch(e){}
+}
+function cacheFresh(o){return !!o&&o.live&&(Date.now()-o.t)<CACHE_TTL;}
+
 // ---------- data fetching (browser-side) ----------
 // After deploying your Cloudflare Worker, paste its URL here (no trailing slash),
 // e.g. "https://nse-data.yourname.workers.dev" — it will be tried first.
@@ -375,19 +483,34 @@ function simSeries(s){
   return{dates,prices,live:false};
 }
 async function loadAll(){
-  let liveCount=0,done=0;
+  // 1) paint cached charts immediately — the page is usable before any network call
+  let painted=0;
+  for(const s of SYMBOLS){
+    const c=cacheGet(s.y);
+    if(c){DATA[s.y]={dates:c.dates,prices:c.prices,live:c.live};renderCard(s);painted++;}
+  }
+  if(painted){
+    $("datastatus").innerHTML='<span class="dot"></span>saved charts loaded · refreshing…';
+    if(detailSym&&!$("detail").classList.contains("hide"))renderDetail();
+  }
+
+  // 2) only hit the network for symbols whose cache is missing or stale (>6h)
   await Promise.allSettled(SYMBOLS.map(async s=>{
-    const d=await fetchSeries(s);
-    DATA[s.y]=d||simSeries(s);
-    if(DATA[s.y].live)liveCount++;
-    done++;
-    $("datastatus").innerHTML='<span class="dot"></span>loading '+done+"/"+SYMBOLS.length+"…";
+    const c=cacheGet(s.y);
+    if(!cacheFresh(c)){
+      const d=await fetchSeries(s);
+      if(d){DATA[s.y]=d;cachePut(s.y,d);}        // fresh data → update cache
+      else if(!DATA[s.y])DATA[s.y]=simSeries(s); // no cache + no network → simulate
+    }
     renderCard(s);
     if(detailSym&&detailSym.y===s.y)renderDetail();
+    if(pendingPlay===s&&DATA[s.y])firePending(s);
   }));
+
+  const liveCount=SYMBOLS.filter(s=>DATA[s.y]&&DATA[s.y].live).length;
   $("datastatus").innerHTML=liveCount>0
     ? '<span style="color:var(--bull)">●</span> live NSE data · '+liveCount+"/"+SYMBOLS.length+" symbols (Yahoo Finance, 1Y daily)"
-    : '<span style="color:var(--gold)">●</span> offline — using simulated charts (CORS proxies unreachable)';
+    : '<span style="color:var(--gold)">●</span> Demo charts chal rahe hain (live data nahi mila)';
 }
 
 // ---------- helpers ----------
@@ -442,7 +565,7 @@ function renderCard(s){
   el.querySelector(".chg").textContent=(chg>=0?"+":"")+chg.toFixed(1)+"%";
   el.querySelector(".chg").className="chg "+(chg>=0?"up":"down");
   el.querySelector(".px").textContent=fmtP(s,p[p.length-1]);
-  el.querySelector(".src").textContent=d.live?"LIVE · 1Y":"SIM · 1Y";
+  el.querySelector(".src").textContent=d.live?"LIVE · 1Y":"DEMO CHART · 1Y";
   el.querySelector(".src").className="src "+(d.live?"live":"sim");
   sparkline(el.querySelector(".spark"),p);
 }
@@ -465,7 +588,7 @@ let detailSym=null, period="1Y", smooth=false;
 function track(name,params){if(typeof gtag==="function")gtag("event",name,params||{});}
 
 function openDetail(s){
-  detailSym=s;
+  detailSym=s;mode="free";returnTo="detail";
   $("home").classList.add("hide");
   $("detail").classList.remove("hide");
   renderDetail();
@@ -475,14 +598,57 @@ $("d-back").onclick=()=>{
   $("detail").classList.add("hide");
   $("home").classList.remove("hide");
 };
+function setPeriod(p){
+  period=p;
+  document.querySelectorAll(".chip[data-p]").forEach(x=>x.classList.toggle("on",x.dataset.p===p));
+}
 document.querySelectorAll(".chip[data-p]").forEach(b=>{
-  b.onclick=()=>{
-    document.querySelectorAll(".chip[data-p]").forEach(x=>x.classList.remove("on"));
-    b.classList.add("on");
-    period=b.dataset.p;
-    renderDetail();
-  };
+  b.onclick=()=>{setPeriod(b.dataset.p);renderDetail();};
 });
+
+// ---------- one-tap play: daily ride + random chart ----------
+// Daily Ride: same stock + period for everyone on a given (local) date, numbered from launch.
+const LAUNCH_UTC=Date.UTC(2026,5,12);
+function todayKey(){
+  const d=new Date();
+  return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+}
+function dailyPick(){
+  const key=todayKey();
+  let h=7;for(const c of key)h=(h*31+c.charCodeAt(0))>>>0;
+  const r=rng(h);r();
+  return{key,n:Math.floor((Date.parse(key)-LAUNCH_UTC)/864e5)+1,
+    s:SYMBOLS[Math.floor(r()*SYMBOLS.length)],p:["3M","6M","1Y"][Math.floor(r()*3)]};
+}
+const DAILY=dailyPick();
+$("daily-lbl").textContent="Daily Ride #"+DAILY.n+" · "+DAILY.s.sym+" · "+DAILY.p;
+
+let mode="free", returnTo="detail", pendingPlay=null;
+// start a run straight from home; waits for the chart if it's still loading
+function quickPlay(s,p,m){
+  detailSym=s;setPeriod(p);mode=m;returnTo="home";
+  if(m==="daily"){smooth=false;$("d-smooth").classList.remove("on");}   // daily = same ride for all
+  track("quick_play",{mode:m,stock:s.sym,period:p});
+  if(DATA[s.y]){startRun();return;}
+  // not loaded yet: show loading, start as soon as it arrives (or simulate after 6s)
+  pendingPlay=s;
+  ["play-daily","play-random"].forEach(id=>$(id).disabled=true);
+  $("daily-lbl").textContent="loading "+s.sym+" chart…";
+  setTimeout(()=>{if(pendingPlay===s){if(!DATA[s.y])DATA[s.y]=simSeries(s);firePending(s);}},2000);
+}
+function firePending(s){
+  if(pendingPlay!==s)return;
+  pendingPlay=null;
+  ["play-daily","play-random"].forEach(id=>$(id).disabled=false);
+  $("daily-lbl").textContent="Daily Ride #"+DAILY.n+" · "+DAILY.s.sym+" · "+DAILY.p;
+  startRun();
+}
+function randomStock(exclude){
+  const pool=SYMBOLS.filter(s=>s!==exclude);
+  return pool[Math.floor(Math.random()*pool.length)];
+}
+$("play-daily").onclick=()=>quickPlay(DAILY.s,DAILY.p,"daily");
+$("play-random").onclick=()=>quickPlay(randomStock(),["3M","6M"][Math.floor(Math.random()*2)],"free");
 $("d-smooth").onclick=()=>{
   smooth=!smooth;
   $("d-smooth").classList.toggle("on",smooth);
@@ -557,7 +723,7 @@ function renderDetail(){
   $("s-slope").textContent=terrainStats(p).maxSlope+"°";
   $("d-note").textContent=ser.live
     ?"live 1Y daily closes · Yahoo Finance · "+ser.dates[0]+" → "+ser.dates[ser.dates.length-1]
-    :"simulated data (live fetch unavailable) · refresh to retry";
+    :"demo chart (live data nahi mila) · refresh to retry";
   drawPreview(ser,s);
 }
 
@@ -705,11 +871,11 @@ function priceAt(x){
 const G=2750;   // gravity — higher = heavier, hugs the ground, less floaty air
 const VEHICLES={
  bike:{key:"bike",label:"Bike",emoji:"🏍️",wr:14,wb:58,accel:900,nAccel:850,brake:1100,
-   maxV:1350,maxVN:1750,jump:640,tqG:8.5,tqA:13.5,headX:-10,headY:-52,rekt:"REKT −20"},
+   maxV:1350,maxVN:1750,jump:640,tqG:8.5,tqA:13.5,headX:-10,headY:-52,rekt:["STOP LOSS HIT −20","LOWER CIRCUIT −20","MARGIN CALL −20","REKT −20"]},
  auto:{key:"auto",label:"Auto",emoji:"🛺",wr:11,wb:66,accel:760,nAccel:700,brake:1000,
-   maxV:1080,maxVN:1420,jump:470,tqG:6.5,tqA:9.5,headX:0,headY:-46,rekt:"AUTO PALTI −20"},
+   maxV:1080,maxVN:1420,jump:470,tqG:6.5,tqA:9.5,headX:0,headY:-46,rekt:["AUTO PALTI −20","METER DOWN −20","LOWER CIRCUIT −20","MARGIN CALL −20"]},
  cycle:{key:"cycle",label:"Cycle",emoji:"🚲",wr:15,wb:52,accel:540,nAccel:620,brake:900,
-   maxV:920,maxVN:1200,jump:730,tqG:9.5,tqA:16,headX:-8,headY:-54,rekt:"CHAIN UTRI −20"},
+   maxV:920,maxVN:1200,jump:730,tqG:9.5,tqA:16,headX:-8,headY:-54,rekt:["CHAIN UTRI −20","PUNCTURE −20","STOP LOSS HIT −20","REKT −20"]},
 };
 let veh=VEHICLES.bike;
 function setVehicle(k){
@@ -731,11 +897,12 @@ function resetBike(toX){
   bike.y=groundY(bike.x)-veh.wr-2;
   bike.vx=0;bike.vy=0;bike.a=groundSlope(bike.x);bike.va=0;
   bike.airT=0;bike.crashT=0;bike.finished=false;bike.jumpCd=0;
-  bike.nosInAir=false;bike.trickShown=false;
+  bike.nosInAir=false;bike.trickShown=false;wheelieT=0;
 }
 function fullReset(){
   resetBike();
   pts=0;flips=0;nitro=1;runT=0;wheelieT=0;bike.lastAir=0;
+  crashes=0;lastCrash=-99;lastAvg=-99;stuckT=0;lastRekt="";memeOnce={};dipT=0;moonT=0;hodl=false;
   streak=1;maxStreak=1;bestCombo="";nosWas=false;
   startPrice=priceAt(bike.x);
   qty=Math.max(1,Math.round(100000/startPrice));
@@ -745,12 +912,14 @@ function fullReset(){
 const keys={};
 addEventListener("keydown",e=>{
   keys[e.code]=true;
+  if(state==="play"&&countT>0.5)countT=0.5;   // any key skips the countdown
   if(e.code==="KeyR"&&state==="play")fullReset();
+  if(e.code==="Enter"&&state==="over"&&$("overlay").style.display==="flex"){e.preventDefault();startRun();}
   if(state==="play"&&["ArrowUp","ArrowDown","Space","ArrowLeft","ArrowRight"].includes(e.code))e.preventDefault();
 });
 addEventListener("keyup",e=>keys[e.code]=false);
 const K={
-  gas:()=>keys.ArrowUp||keys.KeyW,
+  gas:()=>keys.ArrowUp||keys.KeyW||autoGas,
   left:()=>keys.ArrowLeft||keys.KeyA,
   right:()=>keys.ArrowRight||keys.KeyD,
   jump:()=>keys.Space,
@@ -763,14 +932,65 @@ function bindTouch(id,code){
   el.addEventListener("touchstart",on,{passive:false});
   el.addEventListener("touchend",off);el.addEventListener("touchcancel",off);
   el.addEventListener("mousedown",on);el.addEventListener("mouseup",off);
+  el.addEventListener("mouseleave",off);el.addEventListener("pointercancel",off);
 }
 bindTouch("t-gas","ArrowUp");bindTouch("t-left","ArrowLeft");
 bindTouch("t-right","ArrowRight");bindTouch("t-jump","Space");bindTouch("t-nitro","KeyN");
 const isTouch=matchMedia("(pointer:coarse)").matches;
+// one-thumb mode: throttle held for you on touch (toggle "GAS: AUTO"), you only steer flips
+let autoGas=false;
+function setAutoGas(v){
+  autoGas=v;try{localStorage.setItem("dr_autogas",v?"1":"0")}catch(e){}
+  $("t-auto").textContent=v?"GAS: AUTO":"GAS: MANUAL";$("t-auto").classList.toggle("on",v);$("t-gas").classList.toggle("hide",v);
+}
+try{setAutoGas(isTouch&&localStorage.getItem("dr_autogas")!=="0")}catch(e){setAutoGas(isTouch)}
+$("t-auto").onclick=()=>{$("t-auto").blur();setAutoGas(!autoGas);};
+const CANVAS_EMOJI_OK=!/Android [4-9]\b/.test(navigator.userAgent);
+let CANVAS_EMOJI=CANVAS_EMOJI_OK;   // let, so tests can force the no-emoji path
 
 // ---------- state ----------
 let state="menu",camX=0,camY=0,camZoom=1,last=0,toastT=0;
-function toast(m){$("toast").textContent=m;$("toast").style.opacity=1;toastT=1.3;}
+// sticker toasts: ambient(1) < trick(2) < crash(3); higher replaces, lower is dropped while one shows
+const T_PRI={ambient:1,trick:2,crash:3},T_DUR={ambient:1.1,trick:1.3,crash:1.0};
+let toastPri=0,toastLast=-99,ambQ=null,ambSeen={},shake=0;
+const NOW=()=>performance.now()/1000;
+const RMOTION=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function toast(m,kind="trick",dur){
+  const p=T_PRI[kind]||2,el=$("toast");
+  if(toastT>0&&p<toastPri)return;
+  el.className=kind;void el.offsetWidth;            // restart the pop-in
+  el.textContent=m;el.style.setProperty("--r",(Math.random()*8-4).toFixed(1)+"deg");
+  el.className=kind+" on";toastT=dur||T_DUR[kind]||1.3;toastPri=p;toastLast=NOW();
+}
+function clearToast(){toastT=0;toastPri=0;ambQ=null;$("toast").className="";}
+// ambient callouts: only on a free screen, ≥2.5s after any toast, same line not within 10s; queue of 1
+function ambient(m){
+  const n=NOW();
+  if(ambSeen[m]&&n-ambSeen[m]<10)return;
+  if(toastT<=0&&n-toastLast>=2.5){ambSeen[m]=n;toast(m,"ambient");}
+  else if(!ambQ)ambQ={m,t:n};
+}
+function addShake(a){if(!RMOTION)shake=Math.min(1,shake+a);}
+let lastAvg=-99,stuckT=0,crashes=0,lastCrash=-99,lastRekt="",memeOnce={},dipT=0,moonT=0,hodl=false;
+// meme callouts, checked once per frame while riding
+function memes(dt){
+  if(bike.crashT>0||bike.finished)return;
+  if(bike.onGround){
+    hodl=false;
+    const sl=groundSlope(bike.x);
+    dipT=sl>0.35&&bike.vx>200?dipT+dt:0;
+    moonT=sl<-0.35&&bike.vx>150?moonT+dt:0;
+    if(dipT>=0.6&&dipT-dt<0.6)ambient("BUY THE DIP 📉");
+    if(moonT>=1&&moonT-dt<1)ambient("TO THE MOON 🚀");
+    // stalled on a climb with gas held → nudge towards nitro, once per run
+    stuckT=K.gas()&&sl<-0.15&&Math.abs(bike.vx)<40?stuckT+dt:0;
+    if(stuckT>=2&&!memeOnce.nos){memeOnce.nos=1;toast("NOS dabao ⚡","trick");}
+  }else if(bike.airT>1.2&&!hodl){hodl=true;ambient("HODL… 💎🙌");}
+  const pl=(priceAt(bike.x)-startPrice)*qty;
+  if(pl>=2000&&!memeOnce.g){memeOnce.g=1;ambient("GREEN HAI BHAI 💚");}
+  if(pl<=-2000&&!memeOnce.r){memeOnce.r=1;ambient("PAPER LOSS HAI, CHILL 😬");}
+  if(K.nitro()&&nitro>0.02&&bike.vx>0.9*veh.maxVN&&!memeOnce.n){memeOnce.n=1;ambient("CIRCUIT BREAKER?! ⚡");}
+}
 // grant points scaled by the current combo streak, then grow the streak (caps at ×5)
 function award(base,label,combo){
   const g=Math.round(base*Math.max(1,streak));pts+=g;
@@ -805,6 +1025,12 @@ function step(dt){
   nosWas=usingN;
 
   if(bike.onGround){
+    const slope=groundSlope(bike.x);
+    let da=slope-bike.a;
+    while(da>Math.PI)da-=2*Math.PI;
+    while(da<-Math.PI)da+=2*Math.PI;
+    // flipped onto the lid: crash BEFORE scoring, so a crash-landing never pays out
+    if(Math.abs(da)>Math.PI*0.88){bike.airT=0;bike.nosInAir=false;crash();return;}
     if(bike.airT>0.25){
       bike.lastAir=bike.airT;
       const air=bike.airT;
@@ -821,25 +1047,20 @@ function step(dt){
         else if(air>2)named="MULTIBAGGER";        // flip + huge hang time
         if(named){bestCombo=named;award(p+150,named+" "+(nf>1?nf+"× ":"")+"PALTI",true);}
         else award(p,(nf>1?nf+"× ":"")+"BACKFLIP",false);
-      }else if(air>1.6){award(120,"SUPERMAN AIR",false);}
-      else if(air>0.7){award(Math.round(air*18),"BIG AIR",false);}
+      }else if(air>1.6){award(120,"DIAMOND HANDS AIR",false);}
+      else if(air>0.5){award(Math.round(air*18),"BIG AIR",false);}
+      if(air>1.6)addShake(0.25);
     }
     bike.airT=0;bike.nosInAir=false;
-
-    const slope=groundSlope(bike.x);
-    let da=slope-bike.a;
-    while(da>Math.PI)da-=2*Math.PI;
-    while(da<-Math.PI)da+=2*Math.PI;
-    if(Math.abs(da)>Math.PI*0.88){crash();return;}
 
     if(K.left())bike.va-=veh.tqG*dt;
     if(K.right())bike.va+=veh.tqG*dt;
     const lean=Math.abs(da)>0.30&&Math.abs(da)<Math.PI*0.55;
     if(lean&&Math.abs(bike.vx)>120){
       wheelieT+=dt;
-      if(!bike.trickShown&&wheelieT>0.5){bike.trickShown=true;toast((da>0?"WHEELIE":"STOPPIE")+" 🔥");SND.trick(1);}
+      if(!bike.trickShown&&wheelieT>0.5){bike.trickShown=true;toast(da>0?"WHEELIE = BULLISH 🔥":"STOPPIE = BEARISH 🔥");SND.trick(1);}
       if(wheelieT>0.5){pts+=1;wheelieT-=0.1;}
-    }else{bike.trickShown=false;}
+    }else{bike.trickShown=false;wheelieT=0;}
     // self-right toward the ground angle — stronger = steadier, less tippy
     const k=(K.left()||K.right())?220:480;
     bike.va+=da*k*dt;
@@ -882,8 +1103,9 @@ function step(dt){
     bike.nosInAir=bike.nosInAir||usingN;
     if(bike.airT===0)bike.airStartA=bike.a;
     bike.airT+=dt;
-    if(K.left())bike.va-=veh.tqA*dt;
-    else if(K.right())bike.va+=veh.tqA*dt;
+    const tqA=veh.tqA*(bike.airT>0.25?1.25:1);   // gentle flip assist once properly airborne
+    if(K.left())bike.va-=tqA*dt;
+    else if(K.right())bike.va+=tqA*dt;
     else{
       // no trick input → ease toward the ground angle ahead so landings come in flat
       let dl=groundSlope(bike.x)-bike.a;
@@ -909,29 +1131,187 @@ function crash(){
   bike.crashT=0.8;
   pts=Math.max(0,pts-20);
   bike.lastAir=0;streak=1;        // a crash breaks the combo streak
-  SND.crash();
-  toast(veh.rekt||"REKT −20");
+  SND.crash();addShake(0.7);
+  // overrides first (6th, 3rd, quick repeat), else a random pool line with no immediate repeat
+  const n=NOW();crashes++;
+  let m;
+  if(crashes>=6&&!memeOnce.sebi){memeOnce.sebi=1;m="SEBI SE SHIKAYAT KARU? −20";}
+  else if(crashes===3)m="BHAI NE BOLA THA −20";
+  else if(crashes>=2&&n-lastCrash<6&&n-lastAvg>=15){lastAvg=n;m="AVERAGING DOWN? 🤡 −20";}
+  else{const pool=veh.rekt.filter(x=>x!==lastRekt);m=lastRekt=pool[Math.floor(Math.random()*pool.length)];}
+  lastCrash=n;
+  toast(m,"crash");
   track("crash",{stock:terrain.stock.sym});
 }
 function fmtT(s){const m=Math.floor(s/60),r=s-m*60;return m+":"+(r<10?"0":"")+r.toFixed(1);}
+// ---------- trader ranks (first match wins; q = P&L % on ₹1L, t = pts, c = crashes) ----------
+const RANKS=[
+ {e:"👑",n:"Dalal Street Ka Sultan",r:"Market bhi tera, tricks bhi teri. Screenshot le, flex kar.",ok:(q,t,c)=>q>=5&&t>=500&&c<=1},
+ {e:"💎",n:"Diamond Hands",r:"Chart gira, tu nahi gira. Respect.",ok:(q,t)=>t>=500&&q<0},
+ {e:"📲",n:"Tip-wala Uncle",r:'Har crash ke baad nayi tip: "beta long term hai."',ok:(q,t,c)=>c>=4},
+ {e:"🪦",n:"Dabba Trader",r:"Itna red toh Diwali ki lights bhi nahi hoti.",ok:q=>q<=-8},
+ {e:"🎓",n:"WhatsApp University Graduate",r:"Tricks first class, portfolio third class.",ok:(q,t)=>q<0&&t>=150},
+ {e:"🐂",n:"Bull Run Rider",r:"Stock ne kaam kiya, tune bas gas dabaya. Credit le le.",ok:q=>q>=5},
+ {e:"🏦",n:"FD Hi Sahi Tha",r:"Itna sideways? Mummy bolti thi FD kara le.",ok:q=>q>-2&&q<2},
+ {e:"🧑‍💻",n:"Intraday Intern",r:"Seekh raha hai. Fees market le lega.",ok:()=>true},
+];
+function getRank(p,t,c){const q=p/1000;return RANKS.find(r=>r.ok(q,t,c));}
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const TITLES_UP=["TARGET HIT 🎯","PROFIT BOOKED 💸","GREEN CANDLE GANG 💚"],TITLES_DN=["SL HIT 🫠","LOSS BOOKED 📉","RED DAY, BHAI 🔴"];
+let lastRun=null,ovT=0;
 function finish(){
   bike.finished=true;state="over";
   SND.finish();SND.engineOff();
+  clearToast();   // in-ride stickers shouldn't sit on the results card
   const s=terrain.stock;
   const p=Math.round((priceAt(bike.x)-startPrice)*qty);
-  $("o-title").textContent="TARGET HIT 🎯";
-  $("o-sub").textContent="You rode "+s.name+" ("+period+(smooth?", smooth":"")+") to the close."+
+  const rk=getRank(p,pts,crashes);
+  $("o-title").textContent=pick(p>0?TITLES_UP:TITLES_DN);
+  $("o-rank").textContent=rk.e+" "+rk.n;
+  $("o-roast").textContent=rk.r;
+  $("o-sub").textContent=(mode==="daily"?"Daily Ride #"+DAILY.n+" · ":"")+
+    "You rode "+s.name+" ("+period+(smooth?", smooth":"")+") to the close."+
     (terrain.live?" Real NSE data.":"");
   $("o-time").textContent=fmtT(runT);
   $("o-pts").textContent=pts;
   $("o-flips").textContent=flips;
   $("o-streak").textContent="×"+maxStreak+(bestCombo?" · "+bestCombo:"");
   $("o-price").textContent=fmtP(s,priceAt(bike.x));
-  const pe=$("o-pnl");
-  pe.textContent=(p<0?"-₹":"₹")+Math.abs(p).toLocaleString("en-IN");
+  const pe=$("o-pnl"),pnl=(p<0?"-₹":"₹")+Math.abs(p).toLocaleString("en-IN");
+  pe.textContent=pnl;
   pe.className=p>=0?"up":"down";
-  $("overlay").style.display="flex";
-  track("run_finish",{stock:s.sym,period:period,time:Math.round(runT*10)/10,points:pts,flips:flips,pnl:p,max_streak:maxStreak,best_combo:bestCombo});
+  // plain-language line for non-traders
+  $("o-plain").innerHTML="₹1 lakh lagaye → ₹"+Math.max(0,100000+p).toLocaleString("en-IN")+' <b class="'+(p>=0?"up":"down")+'">bache</b>';
+  // personal best per stock + period (+smooth)
+  let pb={};try{pb=JSON.parse(localStorage.getItem("dr_pb")||"{}")||{}}catch(e){}
+  const key=s.sym+"|"+period+(smooth?"|s":"")+(mode==="daily"?":daily:"+DAILY.key:""),old=pb[key]||0,isPB=pts>old;
+  if(isPB){pb[key]=pts;try{localStorage.setItem("dr_pb",JSON.stringify(pb))}catch(e){}}
+  $("o-best").textContent=Math.max(old,pts)+" pts"+(isPB&&pts>0?" · NEW PB 🔥":"");
+  lastRun={s,p,pnl:"₹"+Math.abs(p).toLocaleString("en-IN"),rk,pts,flips,time:fmtT(runT),period,
+    daily:mode==="daily",veh:veh.key,prices:terrain.prices.slice()};
+  if(p>0)burst();else{addShake(0.35);toast("BAZAAR BAND 🔔","crash");}
+  // let the burst play before the card covers it
+  clearTimeout(ovT);
+  ovT=setTimeout(()=>{if(state!=="over")return;clearToast();$("overlay").style.display="flex";
+    if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();},700);   // Space can't hit a button
+  track("run_finish",{stock:s.sym,period:period,time:Math.round(runT*10)/10,points:pts,flips:flips,pnl:p,max_streak:maxStreak,best_combo:bestCombo,rank:rk.n});
+}
+
+// ---------- confetti / ₹-note burst (screen space, profit finish only) ----------
+let conf=[];
+function burst(){
+  conf=[];const N=isTouch?60:110;
+  for(let i=0;i<N;i++){
+    const o=i%3,sx=o===0?W/2:o===1?0:W;   // bottom centre + both corners, corners fire inward
+    const vx=o===0?(Math.random()*2-1)*420:(o===1?1:-1)*Math.random()*420;
+    conf.push({x:sx,y:H+10,vx,vy:-900-Math.random()*500,a:Math.random()*6,va:(Math.random()*2-1)*9,
+      life:2.2,note:i%2===0,col:pick(["#e8b34b","#35e0a1","#ffffff"])});
+  }
+}
+function updConf(dt){
+  for(const c of conf){c.vy+=1100*dt;c.x+=c.vx*dt;c.y+=c.vy*dt;c.a+=c.va*dt;c.life-=dt;}
+  conf=conf.filter(c=>c.life>0);
+}
+function drawConf(){
+  for(const c of conf){
+    ctx.save();ctx.globalAlpha=Math.min(1,c.life/0.5);ctx.translate(c.x,c.y);ctx.rotate(c.a);
+    if(c.note){ctx.fillStyle="#2fbf71";ctx.fillRect(-7,-4,14,8);
+      ctx.fillStyle="#0b3d22";ctx.font="700 9px system-ui,sans-serif";ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillText("₹",0,0.5);}
+    else{ctx.fillStyle=c.col;ctx.fillRect(-3,-3,6,6);}
+    ctx.restore();
+  }
+}
+
+// ---------- share card (1080×1920 PNG) + share flow ----------
+const noEmoji=t=>t.replace(/[\p{Extended_Pictographic}\u200d\ufe0f]/gu,"").replace(/\s+/g," ").trim();
+function wrapText(g,t,maxW,maxL){
+  const out=[];let line="";
+  for(const w of t.split(" ")){
+    const tryL=line?line+" "+w:w;
+    if(g.measureText(tryL).width>maxW&&line){out.push(line);line=w;}else line=tryL;
+  }
+  if(line)out.push(line);
+  if(out.length>maxL){out.length=maxL;let l=out[maxL-1];while(l&&g.measureText(l+"…").width>maxW)l=l.slice(0,-1);out[maxL-1]=l+"…";}
+  return out;
+}
+function fitFont(g,t,wt,px,maxW,fam){do{g.font=wt+" "+px+"px "+fam;px-=2;}while(g.measureText(t).width>maxW&&px>20);}
+function caption(r){
+  const pool=["Maine {sym} ke chart pe {ride}. Rank: {rank}. Tu kar ke dikha 😏","{pts} points, {flips} backflips, 0 financial advice. 🏍️📈"];
+  if(r.daily)pool.push("DalalRider Daily #{n}: {rank}. Aaj ka chart mera tha.");
+  pool.push(r.p>0?"Market se {pnl} nikaal liye. Bhai ne bola tha 📈":"{sym} ne mujhe {pnl} ka chuna lagaya 😭 Tera turn.");
+  const v={ride:{bike:"bike chalayi",auto:"auto chalaya",cycle:"cycle chalayi"}[r.veh]||"bike chalayi",sym:r.s.sym,pnl:r.pnl,rank:r.rk.n,pts:r.pts,flips:r.flips,n:DAILY.n};
+  return pick(pool).replace(/\{(\w+)\}/g,(m,k)=>v[k]);
+}
+function makeCard(r,cap){
+  const c=document.createElement("canvas");c.width=1080;c.height=1920;
+  const g=c.getContext("2d"),F="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif";
+  const BG="#1a1240",GOLD="#ffb627",PINK="#ff4f9a",CHALK="#fff4e0",UP="#35e0a1",DN="#f1535e",DIM="#a9a3c9";
+  g.fillStyle=BG;g.fillRect(0,0,1080,1920);g.textAlign="center";g.textBaseline="alphabetic";
+  // logo + chip
+  g.font="800 88px "+F;const wa=g.measureText("Dalal").width,wb=g.measureText("Rider").width,lx=540-(wa+wb)/2;
+  g.textAlign="left";g.fillStyle=CHALK;g.fillText("Dalal",lx,112);g.fillStyle=UP;g.fillText("Rider",lx+wa,112);g.textAlign="center";
+  const d=new Date(),chip=r.daily?"Daily Ride #"+DAILY.n+" · "+d.getDate()+" "+d.toLocaleString("en-IN",{month:"short"}):r.s.sym+" · "+r.period;
+  g.font="700 32px "+F;const cw=g.measureText(chip).width+48;
+  g.fillStyle="rgba(255,79,154,.18)";g.strokeStyle=PINK;g.lineWidth=3;
+  g.beginPath();g.roundRect(540-cw/2,140,cw,52,26);g.fill();g.stroke();
+  g.fillStyle=CHALK;g.fillText(chip,540,177);
+  // rank + roast
+  g.fillStyle=GOLD;fitFont(g,r.rk.n,"800",84,960,F);g.fillText(r.rk.n,540,330);
+  g.fillStyle=DIM;g.font="500 40px "+F;
+  wrapText(g,noEmoji(r.rk.r),960,2).forEach((l,i)=>g.fillText(l,540,400+i*52));
+  // chart
+  g.fillStyle="rgba(255,255,255,.05)";g.beginPath();g.roundRect(60,540,960,600,28);g.fill();
+  const P=r.prices,lo=Math.min(...P),hi=Math.max(...P);
+  const X=i=>110+i/(P.length-1)*860,Y=v=>1080-(v-lo)/(hi-lo||1)*470;
+  g.lineCap="round";g.lineJoin="round";g.lineWidth=4;g.shadowBlur=8;
+  for(const up of[true,false]){
+    g.strokeStyle=g.shadowColor=up?UP:DN;g.beginPath();
+    for(let i=0;i<P.length-1;i++){if((P[i+1]>=P[i])!==up)continue;g.moveTo(X(i),Y(P[i]));g.lineTo(X(i+1),Y(P[i+1]));}
+    g.stroke();
+  }
+  g.shadowBlur=0;g.font="700 28px "+F;g.fillStyle=CHALK;
+  g.textAlign="left";g.fillText(fmtP(r.s,P[0]),90,1120);
+  g.textAlign="right";g.fillText(fmtP(r.s,P[P.length-1])+" ▸ close",990,1120);
+  // 2×2 stats
+  const cells=[["P&L on ₹1L",(r.p<0?"▼ ":"▲ ")+r.pnl,r.p<0?DN:UP],["points",String(r.pts),CHALK],["backflips",String(r.flips),CHALK],["time",r.time,CHALK]];
+  g.textAlign="center";
+  cells.forEach(([lab,val,col],i)=>{
+    const cx=300+(i%2)*480,cy=1230+Math.floor(i/2)*160;
+    g.fillStyle=DIM;g.font="600 28px "+F;g.fillText(lab.toUpperCase(),cx,cy+30);
+    g.fillStyle=col;fitFont(g,val,"800",i?84:110,440,F);g.fillText(val,cx,cy+128);
+  });
+  // caption sticker
+  // caption: 2 lines at 44px, else 3 lines at 38px so the rank never gets cut
+  let fz=44;g.font="800 44px "+F;let cl=wrapText(g,noEmoji(cap),860,9);
+  if(cl.length>2){fz=38;g.font="800 38px "+F;cl=wrapText(g,noEmoji(cap),860,3);}
+  const lh=Math.round(fz*1.32);
+  g.save();g.translate(540,cl.length>2?1670:1655);g.rotate(-2*Math.PI/180);
+  const sh=cl.length*lh+50;g.fillStyle=GOLD;g.strokeStyle="#fff";g.lineWidth=6;
+  g.beginPath();g.roundRect(-470,-sh/2,940,sh,24);g.fill();g.stroke();
+  g.fillStyle=BG;cl.forEach((l,i)=>g.fillText(l,0,-sh/2+25+fz+i*lh-6));
+  g.restore();
+  // footer
+  g.fillStyle=UP;g.font="800 40px "+F;g.fillText("dalalrider.in",540,1830);
+  g.fillStyle=DIM;g.font="500 28px "+F;g.fillText("Not financial advice. Just vibes.",540,1878);
+  return c;
+}
+function shareRun(){
+  if(!lastRun)return;
+  const cap=caption(lastRun),text=cap+"\n"+location.href+" (not financial advice, just vibes)";
+  makeCard(lastRun,cap).toBlob(async b=>{
+    if(!b)return;
+    const f=new File([b],"dalalrider.png",{type:"image/png"});
+    try{
+      if(navigator.canShare&&navigator.canShare({files:[f]})){
+        await navigator.share({files:[f],text});track("share",{method:"native"});return;
+      }
+    }catch(e){if(e&&e.name==="AbortError")return;}
+    const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="dalalrider.png";
+    document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+    try{navigator.clipboard&&navigator.clipboard.writeText(text).catch(()=>{});}catch(e){}
+    toast("Image saved + caption copied 📋","trick");
+    track("share",{method:"download"});
+  },"image/png");
 }
 
 // ---------- drawing ----------
@@ -940,6 +1320,7 @@ function draw(){
   const t=terrain,SEG=t.seg;
   // apply the airtime zoom around screen centre; all world drawing below is unchanged
   ctx.save();
+  if(shake>0){const o=14*shake*shake;ctx.translate(o*(Math.random()*2-1),o*(Math.random()*2-1));}
   ctx.translate(W/2,H/2);ctx.scale(camZoom,camZoom);ctx.translate(-W/2,-H/2);
   const margin=(W/camZoom-W)/2;            // extra world revealed on each side when zoomed out
   const BOT=H/camZoom+120;                 // fill baseline below the visible bottom at any zoom
@@ -1000,6 +1381,9 @@ function draw(){
     ctx.fillStyle="#5d646f";ctx.font="10px ui-monospace,Menlo,monospace";
     const dd=t.dates[idx]?t.dates[idx].slice(5):"";
     ctx.fillText(dd,x,y+(isMin?60:-52));
+    if(isMin){ctx.fillStyle="#e9edf2";ctx.font="700 11px ui-monospace,Menlo,monospace";ctx.fillText("BOTTOM (probably)",x,y+76);}
+    else{ctx.fillStyle="#e8b34b";ctx.font="700 12px ui-monospace,Menlo,monospace";ctx.fillText("ATH*",x,y-80);
+      ctx.fillStyle="#5d646f";ctx.font="9px ui-monospace,Menlo,monospace";ctx.fillText("*iss chart ka",x,y-68);}
     ctx.textAlign="left";
   }
   // market-event flags — big up/down days planted on the chart terrain
@@ -1015,10 +1399,28 @@ function draw(){
     ctx.fillStyle="#0d0d11";ctx.font="700 11px ui-monospace,Menlo,monospace";ctx.textAlign="center";
     ctx.fillText(up?"▲":"▼",x+8,y-42);
     ctx.fillStyle=col;ctx.font="700 11px ui-monospace,Menlo,monospace";
-    ctx.fillText((up?"+":"")+(e.pct*100).toFixed(0)+"%",x,y-58);
+    const r=Math.round(Math.abs(e.pct*100)),big=up?r>=7:r>=6;
+    const lab=(up?(big?"ROCKET +":"PUMP +"):(big?"BLOODBATH −":"OUCH −"))+r+"%"+
+      (CANVAS_EMOJI?" "+(up?(big?"🚀":"🎉"):(big?"💀":"📉")):"");
+    // B8: lift the flag text clear of the min/max labels when they're neighbours
+    const lift=Math.abs(e.idx-t.maxIdx)<=2||Math.abs(e.idx-t.minIdx)<=2?50:0;
+    ctx.fillText(lab,x,y-58-lift);
     ctx.textAlign="left";
   }
   drawBike();
+  ctx.restore();
+  if(conf.length)drawConf();
+  if(countT>0&&state==="play")drawCount();
+}
+// 3 → 2 → 1 → MARKET KHUL GAYA!, 0.5s each (physics paused until the last one)
+function drawCount(){
+  const go=countT<=0.5,ph=(countT%0.5)/0.5;
+  const txt=go?"MARKET KHUL GAYA!"+(CANVAS_EMOJI?" 🔔":""):String(Math.ceil((countT-0.5)/0.5));
+  const fs=go?Math.min(56,W/11):Math.min(140,H*0.28);
+  ctx.save();ctx.textAlign="center";ctx.textBaseline="middle";
+  ctx.translate(W/2,H*0.36);ctx.scale(1+0.25*ph,1+0.25*ph);ctx.globalAlpha=Math.min(1,0.35+ph*2);
+  ctx.font="800 "+fs+"px system-ui,sans-serif";ctx.lineWidth=Math.max(4,fs/12);ctx.lineJoin="round";
+  ctx.strokeStyle="#0d0d11";ctx.strokeText(txt,0,0);ctx.fillStyle=go?"#35e0a1":"#e8b34b";ctx.fillText(txt,0,0);
   ctx.restore();
 }
 
@@ -1145,15 +1547,13 @@ function drawMinimap(){
 // ---------- HUD ----------
 function updateHUD(){
   const s=terrain.stock;
-  $("h-sym").textContent=s.sym+" · "+period+(smooth?" · SMOOTH":"")+(terrain.live?"":" · SIM");
+  $("h-sym").textContent=s.sym+" · "+period+(smooth?" · SMOOTH":"")+(terrain.live?"":" · demo chart");
   $("h-pts").textContent=pts;
   $("h-streak").textContent=streak>1?"COMBO ×"+streak:"";
-  const a=bike.airT>0?bike.airT:bike.lastAir;
-  $("h-air").textContent=a.toFixed(1)+"s";
   const price=priceAt(bike.x);
-  const pl=Math.round((price-startPrice)*qty);
-  $("h-price").innerHTML=fmtP(s,price)+
-    ' <span class="'+(pl>=0?"up":"down")+'">'+(pl>=0?"+":"−")+"₹"+Math.abs(pl).toLocaleString("en-IN")+"</span>";
+  const pl=Math.round((price-startPrice)*qty),pe=$("h-pnl");
+  pe.textContent=(pl>=0?"+":"−")+"₹"+Math.abs(pl).toLocaleString("en-IN");pe.className="row2 "+(pl>=0?"up":"down");
+  $("h-price").textContent=fmtP(s,price);
   $("timer").textContent=fmtT(runT);
   $("nitrofill").style.width=(nitro*100)+"%";
 }
@@ -1162,8 +1562,17 @@ function updateHUD(){
 function loop(ts){
   requestAnimationFrame(loop);
   const dt=Math.min(0.033,(ts-last)/1000)||0.016;last=ts;
+  // toasts tick in every state (B6); a queued ambient line shows once the screen is free
+  if(toastT>0){toastT-=dt;if(toastT<=0){toastPri=0;$("toast").classList.remove("on");}}
+  if(ambQ&&toastT<=0&&NOW()-toastLast>=2.5){const q=ambQ;ambQ=null;if(state==="play"&&NOW()-q.t<4)ambient(q.m);}
+  shake=Math.max(0,shake-2.8*dt);
   if(state==="menu"||!terrain)return;
-  if(state==="play"){const sub=4;for(let i=0;i<sub;i++)step(dt/sub);SND.engine(bike.vx,!!K.gas());}
+  if(conf.length)updConf(dt);
+  if(state==="play"){
+    if(countT>0)countT=Math.max(0,countT-dt);
+    if(countT<=0.5){const sub=4;for(let i=0;i<sub;i++)step(dt/sub);memes(dt);tutTick();}
+    SND.engine(bike.vx,!!K.gas());
+  }
   // look ahead in the direction of travel so fast sections & landings aren't blind
   const lead=Math.max(-W*0.10,Math.min(W*0.18,bike.vx*0.13));
   const tx=bike.x-W*0.36+lead, ty=bike.y-H*0.52;
@@ -1178,26 +1587,42 @@ function loop(ts){
   draw();
   drawMinimap();
   if(state==="play")updateHUD();
-  if(toastT>0){toastT-=dt;if(toastT<=0)$("toast").style.opacity=0;}
 }
 requestAnimationFrame(loop);
 
 // ---------- flow ----------
 const GAME_UI=["hud-tl","hud-tc","minimap","legend","brand","g-home","mute"];
+let countT=0,tutStep=-1;
+addEventListener("pointerdown",()=>{if(state==="play"&&countT>0.5)countT=0.5;},true);   // any tap skips
+const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+// first-run tips, spaced through the first ~15s of riding
+const TIPS_AT=[2,7,12];
+function tutTick(){
+  if(tutStep<0||tutStep>2||runT<TIPS_AT[tutStep]||(toastT>0&&toastPri>2))return;
+  const tips=[autoGas?"GAS auto hai, chart pe chadho ⬆️":isTouch?"GAS dabao, chart pe chadho ⬆️":"GAS dabao (↑), chart pe chadho ⬆️",
+    isTouch?"Hawa mein ⟲ = backflip = paisa":"Hawa mein ← = backflip = paisa","Ulta gire toh stop loss 💀"];
+  toast(tips[tutStep],"trick",2.2);
+  if(++tutStep>2)lsSet("dr_tut","1");
+}
 function startRun(){
   const ser=currentSeries();
   if(!ser)return;
+  // drop focus from the clicked button so Space (jump) can't re-click it mid-ride
+  if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();
   resize();
   buildTerrain(detailSym,ser);
   buildMinimap();
   fullReset();
   camX=Math.max(0,bike.x-W*0.36);camY=bike.y-H*0.52;camZoom=1;
+  shake=0;clearToast();conf=[];clearTimeout(ovT);
+  countT=2;tutStep=lsGet("dr_tut")?-1:0;
+  if(H>W&&!lsGet("dr_rot")){lsSet("dr_rot","1");toast("📱 Phone ghumao, better dikhega","trick",2);}
   $("detail").classList.add("hide");
   $("home").classList.add("hide");
   $("overlay").style.display="none";
   GAME_UI.forEach(id=>$(id).classList.remove("hide"));
   $("touch").style.display=isTouch?"flex":"none";
-  if(isTouch)$("legend").classList.add("hide");
+  if(isTouch){$("legend").classList.add("hide");$("brand").classList.add("hide");}
   state="play";
   SND.resume();SND.engineOn();
   $("mute").textContent=SND.isMuted()?"🔇":"🔊";
@@ -1205,15 +1630,18 @@ function startRun(){
 }
 function exitToDetail(){
   state="menu";
-  SND.engineOff();
+  SND.engineOff();clearToast();
+  if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();
   $("overlay").style.display="none";
   GAME_UI.forEach(id=>$(id).classList.add("hide"));
   $("touch").style.display="none";
-  $("detail").classList.remove("hide");
+  if(returnTo==="home"){detailSym=null;$("home").classList.remove("hide");}
+  else{$("detail").classList.remove("hide");renderDetail();}
 }
-$("ride").onclick=startRun;
+$("ride").onclick=()=>{mode="free";returnTo="detail";startRun();};
 $("mute").onclick=()=>{const m=SND.setMuted(!SND.isMuted());$("mute").textContent=m?"🔇":"🔊";};
 $("o-retry").onclick=()=>startRun();
+$("o-share").onclick=()=>{$("o-share").blur();shareRun();};
 $("o-menu").onclick=exitToDetail;
 $("g-home").onclick=exitToDetail;
 addEventListener("orientationchange",()=>setTimeout(resize,300));

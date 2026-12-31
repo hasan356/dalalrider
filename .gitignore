@@ -11,3 +11,6 @@ Screenshot*.png
 /data/
 /screens/
 /ui/
+
+# local agent tracker (dev tool, not shipped)
+/agent-board/
