@@ -131,5 +131,229 @@
   "hi": "भाषा",
   "where": "Pages Functions SEO pages / client titles (builder)",
   "vars": []
+ },
+ "land_bike_title": {
+  "hinglish": "Bike Rider Game online: stock chart pe bike chalao · DalalRider",
+  "en": "Bike Rider Game online, free: ride a bike over stock charts · DalalRider",
+  "hi": "बाइक राइडर गेम ऑनलाइन: स्टॉक चार्ट पे बाइक चलाओ · DalalRider",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_bike_desc": {
+  "hinglish": "Free bike wala game, seedha browser mein: real NIFTY 50 chart hi track hai. Gas do, backflip maaro, gap up pe udo. No download, no sign-up, no real money.",
+  "en": "A free bike rider game that runs right in your browser: a real NIFTY 50 chart is the track. Hit the gas, pull backflips, fly off gap ups. No download, no sign-up, no real money.",
+  "hi": "फ़्री बाइक वाला गेम, सीधा ब्राउज़र में: असली NIFTY 50 चार्ट ही ट्रैक है। गैस दो, बैकफ़्लिप मारो, गैप अप पे उड़ो। कोई डाउनलोड नहीं, कोई साइन-अप नहीं, कोई असली पैसा नहीं।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_bike_h1": {
+  "hinglish": "Bike Rider Game: chart pe bike, hawa mein backflip",
+  "en": "Bike Rider Game: a dirt bike on a real stock chart",
+  "hi": "बाइक राइडर गेम: चार्ट पे बाइक, हवा में बैकफ़्लिप",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_bike_p1": {
+  "hinglish": "Ye ek free bike rider game hai jisme road nahi, stock market ka chart hai. NIFTY 50 ya kisi bade NSE stock ke pichhle saal ke daily prices se pahaadiyan banti hain: green din chadhai, red din dhalaan, aur sabse bade gap wale din ramp ya khaai ban jaate hain.",
+  "en": "This is a free bike rider game where the road is a stock market chart. A year of daily prices from NIFTY 50 or a big NSE stock turns into hills: green days climb, red days drop, and the biggest gap days become ramps and cliffs.",
+  "hi": "ये एक फ़्री बाइक राइडर गेम है जिसमें सड़क नहीं, शेयर मार्केट का चार्ट है। NIFTY 50 या किसी बड़े NSE स्टॉक के पिछले साल के डेली प्राइस से पहाड़ियाँ बनती हैं: हरे दिन चढ़ाई, लाल दिन ढलान, और सबसे बड़े गैप वाले दिन रैंप या खाई बन जाते हैं।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_bike_p2": {
+  "hinglish": "Kaise khelein: laptop pe ↑ se gas, ← → se hawa mein jhuko aur backflip maaro, Space se jump. Phone pe GAS, FLIP aur JUMP buttons hain, ya GAS: AUTO on karo aur bas flips sambhalo. Seedha land karo toh points aur combo, sar ke bal gire toh roast pakka.",
+  "en": "How to play: on a laptop, ↑ is gas, ← and → lean you in the air for backflips, Space jumps. On a phone you get GAS, FLIP and JUMP buttons, or switch on GAS: AUTO and just handle the flips. Land clean for points and combos; land on your head and the roast is guaranteed.",
+  "hi": "कैसे खेलें: लैपटॉप पे ↑ से गैस, ← → से हवा में झुको और बैकफ़्लिप मारो, Space से जंप। फ़ोन पे GAS, FLIP और JUMP बटन हैं, या GAS: AUTO ऑन करो और बस फ़्लिप संभालो। सीधा लैंड करो तो पॉइंट और कॉम्बो, सिर के बल गिरे तो रोस्ट पक्का।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_bike_p3": {
+  "hinglish": "Maza kyun aata hai: har chart ek alag track hai, ek ride 1-2 minute ki, aur end mein rank milta hai, jaise 'Diamond Hands' ya 'FD Hi Sahi Tha'. Ye free mini game hai: no download, no login, no real money. ₹1 lakh sirf game ka paisa hai. Bike nahi chahiye? Auto aur cycle bhi hain.",
+  "en": "Why it's fun: every chart is a different track, a ride takes a minute or two, and you finish with a rank like 'Diamond Hands' or 'FD Was Better'. It's a free mini game: no download, no login, no real money. The ₹1 lakh is game money only. Not into bikes? There's an auto and a cycle too.",
+  "hi": "मज़ा क्यों आता है: हर चार्ट एक अलग ट्रैक है, एक राइड 1-2 मिनट की, और आख़िर में रैंक मिलता है, जैसे 'डायमंड हैंड्स' या 'FD ही सही था'। ये फ़्री मिनी गेम है: कोई डाउनलोड नहीं, कोई लॉगिन नहीं, कोई असली पैसा नहीं। ₹1 लाख सिर्फ़ गेम का पैसा है। बाइक नहीं चाहिए? ऑटो और साइकिल भी हैं।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_auto_title": {
+  "hinglish": "Auto Rickshaw Game online: chart pe auto chalao · DalalRider",
+  "en": "Auto Rickshaw Game online, free: drive an auto over stock charts · DalalRider",
+  "hi": "ऑटो रिक्शा गेम ऑनलाइन: चार्ट पे ऑटो चलाओ · DalalRider",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_auto_desc": {
+  "hinglish": "Auto rickshaw game online, free: teen pahiye ka auto, real NSE chart ka track. Aaram se chalao, palti mat khao. No download, no real money.",
+  "en": "A free auto rickshaw game online: a three-wheeler on a real NSE chart track. Take it easy and don't tip over. No download, no real money.",
+  "hi": "फ़्री ऑटो रिक्शा गेम ऑनलाइन: तीन पहिये का ऑटो, असली NSE चार्ट का ट्रैक। आराम से चलाओ, पलटी मत खाओ। कोई डाउनलोड नहीं, कोई असली पैसा नहीं।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_auto_h1": {
+  "hinglish": "Auto Rickshaw Game: chart pe teen pahiye",
+  "en": "Auto Rickshaw Game: three wheels, one stock chart",
+  "hi": "ऑटो रिक्शा गेम: चार्ट पे तीन पहिये",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_auto_p1": {
+  "hinglish": "Bike toh sab chalate hain. Asli test hai auto rickshaw. DalalRider mein tum ek auto ko real stock chart pe chalate ho: NIFTY 50, Reliance, TCS ya kisi aur bade NSE stock ke pichhle saal ke daily prices se bani chadhaiyan aur dhalaan.",
+  "en": "Anyone can ride a bike. The real test is an auto rickshaw. In DalalRider you drive an auto over a real stock chart: climbs and drops built from a year of daily prices of NIFTY 50, Reliance, TCS or another big NSE stock.",
+  "hi": "बाइक तो सब चलाते हैं। असली टेस्ट है ऑटो रिक्शा। DalalRider में तुम एक ऑटो को असली स्टॉक चार्ट पे चलाते हो: NIFTY 50, Reliance, TCS या किसी और बड़े NSE स्टॉक के पिछले साल के डेली प्राइस से बनी चढ़ाइयाँ और ढलान।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_auto_p2": {
+  "hinglish": "Auto bhaari hai aur dheere chalta hai, par dil se. Chadhai pe gas do, tez dhalaan pe gas chhodo, aur jump ke baad seedha utro, warna 'AUTO PALTI' aur roast dono milenge. Phone pe GAS, FLIP, JUMP buttons hain; laptop pe arrow keys. Backflip auto se bhi hota hai, bas himmat chahiye.",
+  "en": "The auto is heavy and slow, but full of heart. Gas on the climbs, ease off on steep drops, and land straight after a jump, or you get an 'AUTO PALTI' and a roast. Phones get GAS, FLIP and JUMP buttons; laptops use the arrow keys. Yes, an auto can backflip. It just takes nerve.",
+  "hi": "ऑटो भारी है और धीरे चलता है, पर दिल से। चढ़ाई पे गैस दो, तेज़ ढलान पे गैस छोड़ो, और जंप के बाद सीधा उतरो, वरना 'ऑटो पलटी' और रोस्ट दोनों मिलेंगे। फ़ोन पे GAS, FLIP, JUMP बटन हैं; लैपटॉप पे ऐरो कीज़। बैकफ़्लिप ऑटो से भी होता है, बस हिम्मत चाहिए।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_auto_p3": {
+  "hinglish": "Ye free auto rickshaw game online hai, seedha browser mein chalta hai: no download, no sign-up, no real money. Har ride ke end mein rank aur ek funny roast milta hai, jise WhatsApp pe dost ko bhej sakte ho. Roz ek naya Daily Ride chart bhi aata hai, sab ke liye same.",
+  "en": "It's a free auto rickshaw game online that runs in your browser: no download, no sign-up, no real money. Every ride ends with a rank and a funny roast you can send to a friend on WhatsApp. There's also a new Daily Ride chart every day, the same for everyone.",
+  "hi": "ये फ़्री ऑटो रिक्शा गेम ऑनलाइन है, सीधा ब्राउज़र में चलता है: कोई डाउनलोड नहीं, कोई साइन-अप नहीं, कोई असली पैसा नहीं। हर राइड के आख़िर में रैंक और एक मज़ेदार रोस्ट मिलता है, जिसे WhatsApp पे दोस्त को भेज सकते हो। रोज़ एक नया डेली राइड चार्ट भी आता है, सबके लिए एक।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_cycle_title": {
+  "hinglish": "Cycle Game online: stock chart pe cycle chalao · DalalRider",
+  "en": "Cycle Game online, free: pedal over real stock charts · DalalRider",
+  "hi": "साइकिल गेम ऑनलाइन: स्टॉक चार्ट पे साइकिल चलाओ · DalalRider",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_cycle_desc": {
+  "hinglish": "Free cycle wala game: halki cycle, real NIFTY 50 chart ka track, hawa mein lambi udaan. Browser mein khelo, no download, no real money.",
+  "en": "A free cycle game: a light bicycle, a real NIFTY 50 chart for a track, long hang time in the air. Play in your browser, no download, no real money.",
+  "hi": "फ़्री साइकिल वाला गेम: हल्की साइकिल, असली NIFTY 50 चार्ट का ट्रैक, हवा में लंबी उड़ान। ब्राउज़र में खेलो, कोई डाउनलोड नहीं, कोई असली पैसा नहीं।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_cycle_h1": {
+  "hinglish": "Cycle Game: halki cycle, bhaari chart",
+  "en": "Cycle Game: a light bike on a heavy chart",
+  "hi": "साइकिल गेम: हल्की साइकिल, भारी चार्ट",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_cycle_p1": {
+  "hinglish": "School wali cycle yaad hai? Ab use stock market ke chart pe chalao. DalalRider ka cycle game real NIFTY 50 aur bade NSE stocks ke pichhle saal ke daily prices se track banata hai: green din chadhai, red din dhalaan, gap wale din ramp.",
+  "en": "Remember your school cycle? Now ride it over a stock market chart. DalalRider's cycle game builds its track from a year of daily prices of NIFTY 50 and big NSE stocks: green days climb, red days drop, gap days become ramps.",
+  "hi": "स्कूल वाली साइकिल याद है? अब उसे शेयर मार्केट के चार्ट पे चलाओ। DalalRider का साइकिल गेम असली NIFTY 50 और बड़े NSE स्टॉक्स के पिछले साल के डेली प्राइस से ट्रैक बनाता है: हरे दिन चढ़ाई, लाल दिन ढलान, गैप वाले दिन रैंप।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_cycle_p2": {
+  "hinglish": "Cycle sabse halki gaadi hai: chadhai pe pedal lagta hai, par jump ke baad hawa mein sabse zyada der udti hai, isliye backflip ke liye best hai. Laptop pe ↑ se pedal, ← → se jhuko; phone pe GAS, FLIP aur JUMP buttons. Seedha land karo, combo badhao, aur crash pe roast suno.",
+  "en": "The cycle is the lightest ride: climbs take some pedalling, but it hangs in the air the longest after a jump, so it's the best for backflips. On a laptop, ↑ pedals and ← → lean; on a phone, use the GAS, FLIP and JUMP buttons. Land straight, grow your combo, and hear the roast when you crash.",
+  "hi": "साइकिल सबसे हल्की गाड़ी है: चढ़ाई पे पैडल लगता है, पर जंप के बाद हवा में सबसे ज़्यादा देर उड़ती है, इसलिए बैकफ़्लिप के लिए बेस्ट है। लैपटॉप पे ↑ से पैडल, ← → से झुको; फ़ोन पे GAS, FLIP और JUMP बटन। सीधा लैंड करो, कॉम्बो बढ़ाओ, और क्रैश पे रोस्ट सुनो।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_cycle_p3": {
+  "hinglish": "Ye free mini game hai jo phone ke browser mein bhi chalta hai: no download, no login, no real money (₹1 lakh sirf game ka hai). Ek ride 1-2 minute ki. Score banao aur WhatsApp pe dost ko challenge bhejo. Bike ya auto try karna hai? Woh bhi ek tap door hain.",
+  "en": "It's a free mini game that runs in a phone browser too: no download, no login, no real money (the ₹1 lakh is game money). A ride takes a minute or two. Set a score and send a friend a challenge on WhatsApp. Want to try the bike or the auto? They're one tap away.",
+  "hi": "ये फ़्री मिनी गेम है जो फ़ोन के ब्राउज़र में भी चलता है: कोई डाउनलोड नहीं, कोई लॉगिन नहीं, कोई असली पैसा नहीं (₹1 लाख सिर्फ़ गेम का है)। एक राइड 1-2 मिनट की। स्कोर बनाओ और WhatsApp पे दोस्त को चैलेंज भेजो। बाइक या ऑटो ट्राई करना है? वो भी एक टैप दूर हैं।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_market_title": {
+  "hinglish": "Share Market Game: real NSE chart pe ride, free · DalalRider",
+  "en": "Stock Market Game, free: ride real NSE charts · DalalRider",
+  "hi": "शेयर मार्केट गेम: असली NSE चार्ट पे राइड, फ़्री · DalalRider",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_market_desc": {
+  "hinglish": "Ek alag share market game: trading nahi, chart pe ride. Aaj ka Daily Ride khelo, real NIFTY 50 data, ₹1 lakh game money. Free, no download, no real money, not financial advice.",
+  "en": "A different kind of stock market game: no trading, you ride the chart. Play today's Daily Ride on real NIFTY 50 data with ₹1 lakh of game money. Free, no download, no real money, not financial advice.",
+  "hi": "एक अलग शेयर मार्केट गेम: ट्रेडिंग नहीं, चार्ट पे राइड। आज की डेली राइड खेलो, असली NIFTY 50 डेटा, ₹1 लाख गेम मनी। फ़्री, कोई डाउनलोड नहीं, कोई असली पैसा नहीं, फ़ाइनेंशियल सलाह नहीं।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_market_h1": {
+  "hinglish": "Share Market Game: chart ko trade mat karo, ride karo",
+  "en": "Stock Market Game: don't trade the chart, ride it",
+  "hi": "शेयर मार्केट गेम: चार्ट को ट्रेड मत करो, राइड करो",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_market_p1": {
+  "hinglish": "Zyada tar share market game mein buy-sell ke button hote hain. DalalRider mein chart khud race track hai. NIFTY 50 aur 11 bade NSE stocks ke pichhle saal ke daily closing prices se pahaad aur khaai bante hain, aur tum us pe bike, auto ya cycle chalate ho.",
+  "en": "Most stock market games give you buy and sell buttons. In DalalRider the chart itself is the race track. A year of daily closing prices of NIFTY 50 and 11 big NSE stocks becomes hills and valleys, and you ride them on a bike, an auto or a cycle.",
+  "hi": "ज़्यादातर शेयर मार्केट गेम में ख़रीदो-बेचो के बटन होते हैं। DalalRider में चार्ट ख़ुद रेस ट्रैक है। NIFTY 50 और 11 बड़े NSE स्टॉक्स के पिछले साल के डेली क्लोज़िंग प्राइस से पहाड़ और खाई बनते हैं, और तुम उन पे बाइक, ऑटो या साइकिल चलाते हो।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_market_p2": {
+  "hinglish": "Ride shuru hote hi game wala ₹1 lakh lag jaata hai aur chart ke saath upar-neeche hota hai. Rally pe jeb bharti hai, crash pe khaali. Bade gap up aur gap down din ramp aur cliff ban jaate hain, toh ride karte karte dikh jaata hai ki saal bhar stock ne kya kiya. Daily Ride mein roz ek naya chart aata hai, poore India ke liye same.",
+  "en": "When the ride starts, ₹1 lakh of game money goes in, and it rises and falls with the chart. Rallies fill your pocket, crashes empty it. The biggest gap up and gap down days become ramps and cliffs, so by the end you've felt what the stock did over the year. The Daily Ride brings a new chart every day, the same for all of India.",
+  "hi": "राइड शुरू होते ही गेम वाला ₹1 लाख लग जाता है और चार्ट के साथ ऊपर-नीचे होता है। रैली पे जेब भरती है, क्रैश पे ख़ाली। बड़े गैप अप और गैप डाउन वाले दिन रैंप और खाई बन जाते हैं, तो राइड करते-करते दिख जाता है कि साल भर स्टॉक ने क्या किया। डेली राइड में रोज़ एक नया चार्ट आता है, पूरे इंडिया के लिए एक।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_market_p3": {
+  "hinglish": "Ye sirf game hai: no real money, no trading, no deposit, no login, aur not financial advice. Free hai, download nahi karna, phone ya laptop ke browser mein khelo. Score banao, rank aur roast pao, aur WhatsApp pe dost ko challenge bhejo.",
+  "en": "It's only a game: no real money, no trading, no deposit, no login, and not financial advice. It's free, there's nothing to download, and it plays in a phone or laptop browser. Set a score, get a rank and a roast, and send a friend a challenge on WhatsApp.",
+  "hi": "ये सिर्फ़ गेम है: कोई असली पैसा नहीं, कोई ट्रेडिंग नहीं, कोई डिपॉज़िट नहीं, कोई लॉगिन नहीं, और फ़ाइनेंशियल सलाह नहीं। फ़्री है, डाउनलोड नहीं करना, फ़ोन या लैपटॉप के ब्राउज़र में खेलो। स्कोर बनाओ, रैंक और रोस्ट पाओ, और WhatsApp पे दोस्त को चैलेंज भेजो।",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_links_lead": {
+  "hinglish": "Kisi bhi stock ke chart pe seedha ride karo:",
+  "en": "Jump straight onto a stock chart:",
+  "hi": "किसी भी स्टॉक के चार्ट पे सीधा राइड करो:",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_more_lead": {
+  "hinglish": "Aur khelo:",
+  "en": "More ways to play:",
+  "hi": "और खेलो:",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "land_bike_link": {
+  "hinglish": "Bike rider game",
+  "en": "Bike rider game",
+  "hi": "बाइक राइडर गेम",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler) + home about links",
+  "vars": []
+ },
+ "land_auto_link": {
+  "hinglish": "Auto rickshaw game",
+  "en": "Auto rickshaw game",
+  "hi": "ऑटो रिक्शा गेम",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler) + home about links",
+  "vars": []
+ },
+ "land_cycle_link": {
+  "hinglish": "Cycle game",
+  "en": "Cycle game",
+  "hi": "साइकिल गेम",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler) + home about links",
+  "vars": []
+ },
+ "land_market_link": {
+  "hinglish": "Share market game",
+  "en": "Stock market game",
+  "hi": "शेयर मार्केट गेम",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler) + home about links",
+  "vars": []
+ },
+ "land_daily_link": {
+  "hinglish": "Daily Ride",
+  "en": "Daily Ride",
+  "hi": "डेली राइड",
+  "where": "Landing pages /bike-rider-game etc. (functions/_lib/seo.js landingHandler)",
+  "vars": []
+ },
+ "home_about_games_lead": {
+  "hinglish": "Gaadi ke hisaab se khelo:",
+  "en": "Play by ride:",
+  "hi": "गाड़ी के हिसाब से खेलो:",
+  "where": "section.about p.stocks (second line)",
+  "vars": []
  }
 }

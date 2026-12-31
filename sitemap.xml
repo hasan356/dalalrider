@@ -36,6 +36,78 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/daily"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/daily"/>
   </url>
+  <url><loc>https://dalalrider.in/bike-rider-game</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/bike-rider-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/bike-rider-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/bike-rider-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/bike-rider-game"/>
+  </url>
+  <url><loc>https://dalalrider.in/en/bike-rider-game</loc><changefreq>weekly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/bike-rider-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/bike-rider-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/bike-rider-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/bike-rider-game"/>
+  </url>
+  <url><loc>https://dalalrider.in/hi/bike-rider-game</loc><changefreq>weekly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/bike-rider-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/bike-rider-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/bike-rider-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/bike-rider-game"/>
+  </url>
+  <url><loc>https://dalalrider.in/auto-rickshaw-game</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/auto-rickshaw-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/auto-rickshaw-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/auto-rickshaw-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/auto-rickshaw-game"/>
+  </url>
+  <url><loc>https://dalalrider.in/en/auto-rickshaw-game</loc><changefreq>weekly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/auto-rickshaw-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/auto-rickshaw-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/auto-rickshaw-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/auto-rickshaw-game"/>
+  </url>
+  <url><loc>https://dalalrider.in/hi/auto-rickshaw-game</loc><changefreq>weekly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/auto-rickshaw-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/auto-rickshaw-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/auto-rickshaw-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/auto-rickshaw-game"/>
+  </url>
+  <url><loc>https://dalalrider.in/cycle-game</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/cycle-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/cycle-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/cycle-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/cycle-game"/>
+  </url>
+  <url><loc>https://dalalrider.in/en/cycle-game</loc><changefreq>weekly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/cycle-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/cycle-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/cycle-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/cycle-game"/>
+  </url>
+  <url><loc>https://dalalrider.in/hi/cycle-game</loc><changefreq>weekly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/cycle-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/cycle-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/cycle-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/cycle-game"/>
+  </url>
+  <url><loc>https://dalalrider.in/stock-market-game</loc><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/stock-market-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/stock-market-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/stock-market-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/stock-market-game"/>
+  </url>
+  <url><loc>https://dalalrider.in/en/stock-market-game</loc><changefreq>weekly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/stock-market-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/stock-market-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/stock-market-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/stock-market-game"/>
+  </url>
+  <url><loc>https://dalalrider.in/hi/stock-market-game</loc><changefreq>weekly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/stock-market-game"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/stock-market-game"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dalalrider.in/hi/stock-market-game"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dalalrider.in/stock-market-game"/>
+  </url>
   <url><loc>https://dalalrider.in/ride/nifty</loc><changefreq>daily</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://dalalrider.in/ride/nifty"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dalalrider.in/en/ride/nifty"/>

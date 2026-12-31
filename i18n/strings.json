@@ -1721,17 +1721,17 @@
   "note": "Stones are 34px wide: Hindi short forms chosen to fit"
  },
  "misc_page_title": {
-  "hinglish": "DalalRider — Ride any Indian stock chart",
-  "en": "DalalRider — Ride any Indian stock chart",
-  "hi": "DalalRider — किसी भी इंडियन स्टॉक चार्ट पे राइड करो",
+  "hinglish": "DalalRider — Bike rider game on real Indian stock charts",
+  "en": "DalalRider — Bike rider game on real Indian stock charts",
+  "hi": "DalalRider — असली इंडियन स्टॉक चार्ट पे बाइक राइडर गेम",
   "where": "<title>, og/twitter title, closeSheet() navTo",
   "vars": [],
   "note": "Hindi is 140%; fine for a tab title"
  },
  "misc_meta_desc": {
-  "hinglish": "Motocross meets Dalal Street. Ride real NIFTY 50 charts on a motocross bike. Backflip over crashes, wheelie through bull runs.",
-  "en": "Motocross meets Dalal Street. Ride real NIFTY 50 charts on a motocross bike. Backflip over crashes, wheelie through bull runs.",
-  "hi": "मोटोक्रॉस मिला दलाल स्ट्रीट से। असली NIFTY 50 चार्ट पे मोटोक्रॉस बाइक चलाओ। क्रैश पे बैकफ़्लिप, बुल रन में व्हीली।",
+  "hinglish": "Free bike rider game jiska track hai real NIFTY 50 chart. Bike, auto ya cycle chalao, crash pe backflip, bull run pe wheelie. No download, no real money.",
+  "en": "A free bike rider game where the track is a real NIFTY 50 chart. Ride a bike, auto or cycle, backflip the crashes, wheelie the bull runs. No download, no real money.",
+  "hi": "फ़्री बाइक राइडर गेम जिसका ट्रैक है असली NIFTY 50 चार्ट। बाइक, ऑटो या साइकिल चलाओ, क्रैश पे बैकफ़्लिप, बुल रन पे व्हीली। कोई डाउनलोड नहीं, कोई असली पैसा नहीं।",
   "where": "meta description ~L7 (og/twitter variants shorter)",
   "vars": []
  },
@@ -1741,5 +1741,80 @@
   "hi": "DalalRider: रात में स्टॉक चार्ट पे दौड़ता ऑटो-रिक्शा",
   "where": "og:image:alt ~L15",
   "vars": []
+ },
+ "result_wa_btn": {
+  "hinglish": "💬 WhatsApp pe bhejo",
+  "en": "💬 Send on WhatsApp",
+  "hi": "💬 WhatsApp पे भेजो",
+  "where": "#o-wa results card",
+  "vars": []
+ },
+ "wa_msg": {
+  "hinglish": "🏁 DalalRider: {rank}\nMaine {sym} ke chart pe {ride}: {pnl}, score {pts}.\n\"{roast}\"\nHimmat hai toh beat kar 👉 {url}",
+  "en": "🏁 DalalRider: {rank}\nI {ride} on the {sym} chart: {pnl}, score {pts}.\n\"{roast}\"\nBeat it if you can 👉 {url}",
+  "hi": "🏁 DalalRider: {rank}\nमैंने {sym} के चार्ट पे {ride}: {pnl}, स्कोर {pts}।\n\"{roast}\"\nहिम्मत है तो बीट कर 👉 {url}",
+  "where": "WhatsApp share + friend challenge (?c=) on results card / sheet / HUD",
+  "vars": [
+   "rank",
+   "sym",
+   "ride",
+   "pnl",
+   "pts",
+   "roast",
+   "url"
+  ]
+ },
+ "wa_msg_daily": {
+  "hinglish": "🏁 DalalRider Daily #{n}: {rank}\nAaj ke {sym} chart pe {ride}: {pnl}, score {pts}.\n\"{roast}\"\nHimmat hai toh beat kar 👉 {url}",
+  "en": "🏁 DalalRider Daily #{n}: {rank}\nI {ride} on today's {sym} chart: {pnl}, score {pts}.\n\"{roast}\"\nBeat it if you can 👉 {url}",
+  "hi": "🏁 DalalRider डेली #{n}: {rank}\nमैंने आज के {sym} चार्ट पे {ride}: {pnl}, स्कोर {pts}।\n\"{roast}\"\nहिम्मत है तो बीट कर 👉 {url}",
+  "where": "WhatsApp share + friend challenge (?c=) on results card / sheet / HUD",
+  "vars": [
+   "n",
+   "rank",
+   "sym",
+   "ride",
+   "pnl",
+   "pts",
+   "roast",
+   "url"
+  ]
+ },
+ "chal_banner": {
+  "hinglish": "🎯 Dost ka score: <b>{pts}</b> — beat karo!",
+  "en": "🎯 Friend's score: <b>{pts}</b>. Beat it!",
+  "hi": "🎯 दोस्त का स्कोर: <b>{pts}</b> — बीट करो!",
+  "where": "WhatsApp share + friend challenge (?c=) on results card / sheet / HUD (HTML)",
+  "vars": [
+   "pts"
+  ]
+ },
+ "chal_beat": {
+  "hinglish": "🏆 Dost ka score {c} tha. Tumne beat kar diya!",
+  "en": "🏆 Your friend scored {c}. You beat it!",
+  "hi": "🏆 दोस्त का स्कोर {c} था। तुमने बीट कर दिया!",
+  "where": "WhatsApp share + friend challenge (?c=) on results card / sheet / HUD",
+  "vars": [
+   "c"
+  ]
+ },
+ "chal_lost": {
+  "hinglish": "Dost ka score {c}. Bas {gap} pts peeche. Ek aur try?",
+  "en": "Your friend scored {c}. Only {gap} pts short. One more try?",
+  "hi": "दोस्त का स्कोर {c}। बस {gap} पॉइंट पीछे। एक और कोशिश?",
+  "where": "WhatsApp share + friend challenge (?c=) on results card / sheet / HUD",
+  "vars": [
+   "c",
+   "gap"
+  ]
+ },
+ "chal_tie": {
+  "hinglish": "🤝 Barabar! Dost ka score bhi {c} tha. Ek aur ride?",
+  "en": "🤝 A tie! Your friend scored {c} too. One more ride?",
+  "hi": "🤝 बराबर! दोस्त का स्कोर भी {c} था। एक और राइड?",
+  "where": "WhatsApp share + friend challenge (?c=) on results card / sheet / HUD",
+  "vars": [
+   "c"
+  ]
  }
 }

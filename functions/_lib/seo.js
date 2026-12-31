@@ -72,6 +72,16 @@ function faqLd(lang) {
   return { "@context": "https://schema.org", "@type": "FAQPage", inLanguage: LANGS[lang].html, mainEntity: q };
 }
 
+// search-phrase landing pages: /bike-rider-game, /auto-rickshaw-game, /cycle-game (vehicle preselected on home)
+// and /stock-market-game (opens today's Daily Ride, like /daily)
+export const LANDINGS = {
+  bike:   { path: "/bike-rider-game",    deep: { veh: "bike" } },
+  auto:   { path: "/auto-rickshaw-game", deep: { veh: "auto" } },
+  cycle:  { path: "/cycle-game",         deep: { veh: "cycle" } },
+  market: { path: "/stock-market-game",  deep: { daily: 1 } },
+};
+const LAND_RE = Object.values(LANDINGS).map(l => `a[href="${l.path}"]`).join(", ");
+
 // rewrite index.html for a page. m = {lang, path, title, desc, intro?, deep?, ld?}
 export function rewrite(res, m) {
   const L = LANGS[m.lang], url = pageUrl(m.lang, m.path), tr = m.lang !== "hinglish";
@@ -98,10 +108,11 @@ export function rewrite(res, m) {
     // server-side translation of the static text the game also translates at runtime (crawlers see the right language)
     rules.push(["[data-i18n]", { element: e => { const k = e.getAttribute("data-i18n"); if (DICT[k]) e.setInnerContent(String(t(m.lang, k)), { html: true }); } }]);
     rules.push(["[data-i18n-aria]", { element: e => e.setAttribute("aria-label", t(m.lang, e.getAttribute("data-i18n-aria"))) }]);
-    rules.push(['script[type="application/ld+json"]', { element: e => e.setInnerContent(JSON.stringify([videoGameLd(m.lang), faqLd(m.lang)]).replace(/</g, "\\u003c"), { html: true }) }]);
+    if (!m.ld) rules.push(['script[type="application/ld+json"]', { element: e => e.setInnerContent(JSON.stringify([videoGameLd(m.lang), faqLd(m.lang)]).replace(/</g, "\\u003c"), { html: true }) }]);
     // internal links keep the language
-    rules.push(['a[href^="/ride/"], a[href="/daily"]', { element: e => e.setAttribute("href", L.pre + e.getAttribute("href")) }]);
+    rules.push(['a[href^="/ride/"], a[href="/daily"], ' + LAND_RE, { element: e => e.setAttribute("href", L.pre + e.getAttribute("href")) }]);
   }
+  if (m.ld) rules.push(['script[type="application/ld+json"]', { element: e => e.setInnerContent(JSON.stringify(m.ld).replace(/</g, "\\u003c"), { html: true }) }]);
   if (m.intro) {
     rules.push(["h1.logo", { element: e => { e.tagName = "div"; } }]);       // the page's H1 is the intro below
     rules.push(["#seo-intro", { element: e => { e.removeAttribute("hidden"); e.setInnerContent(m.intro, { html: true }); } }]);
@@ -175,4 +186,24 @@ export const stockHandler = lang => async ({ request, env, params, waitUntil }) 
     dn: pct(f.dn.pct), dnd: day(f.dn.t, lang), price: fmt(f.price, inr) }) : "";
   const intro = `<h1>${esc(t(lang, "seo_stock_h1", v))}</h1>\n<p>${esc(t(lang, "seo_stock_intro", { what }))}${move} ${esc(t(lang, "seo_stock_cta"))}</p>`;
   return rewrite(page, { lang, path: "/ride/" + slug, title, desc, intro, deep: { sym: slug, period: "1Y" } });
+};
+
+export const landingHandler = (lang, key) => async ({ request, env }) => {
+  const page = await indexHtml(env, request);
+  if (!page.ok) return page;
+  const P = LANDINGS[key], pre = LANGS[lang].pre, k = "land_" + key;
+  const title = t(lang, k + "_title"), desc = t(lang, k + "_desc");
+  const a = (href, label) => `<a href="${pre}${href}">${esc(label)}</a>`;
+  const stocks = Object.entries(STOCKS).map(([slug, s]) => a("/ride/" + slug, s.name)).join(" · ");
+  const more = Object.keys(LANDINGS).filter(x => x !== key).map(x => a(LANDINGS[x].path, t(lang, "land_" + x + "_link")))
+    .concat(a("/daily", t(lang, "land_daily_link"))).join(" · ");
+  const intro = `<h1>${esc(t(lang, k + "_h1"))}</h1>\n` + [1, 2, 3].map(n => `<p>${esc(t(lang, k + "_p" + n))}</p>`).join("\n")
+    + `\n<p class="links">${esc(t(lang, "land_links_lead"))} ${stocks}</p>\n<p class="links">${esc(t(lang, "land_more_lead"))} ${more}</p>`;
+  const url = pageUrl(lang, P.path);
+  const ld = [{ ...videoGameLd(lang), url, name: "DalalRider", headline: title.replace(/ · DalalRider$/, ""), description: desc },
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+      { "@type": "ListItem", position: 1, name: "DalalRider", item: pageUrl(lang, "/") },
+      { "@type": "ListItem", position: 2, name: t(lang, k + "_link"), item: url }] }];
+  const deep = { ...P.deep, land: key, title: Object.fromEntries(Object.keys(LANGS).map(l => [l, t(l, k + "_title")])) };
+  return rewrite(page, { lang, path: P.path, title, desc, intro, deep, ld });
 };
