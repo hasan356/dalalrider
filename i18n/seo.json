@@ -355,5 +355,96 @@
   "hi": "गाड़ी के हिसाब से खेलो:",
   "where": "section.about p.stocks (second line)",
   "vars": []
+ },
+ "foot_nav_aria": {
+  "hinglish": "Site ke links",
+  "en": "Site links",
+  "hi": "साइट के लिंक",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "foot_h_stocks": {
+  "hinglish": "Stock charts pe ride",
+  "en": "Ride a stock chart",
+  "hi": "स्टॉक चार्ट पे राइड",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "foot_h_games": {
+  "hinglish": "Gaadi chuno",
+  "en": "Pick a ride",
+  "hi": "गाड़ी चुनो",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "foot_h_more": {
+  "hinglish": "Aur",
+  "en": "More",
+  "hi": "और",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "foot_h_lang": {
+  "hinglish": "Bhasha",
+  "en": "Language",
+  "hi": "भाषा",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "foot_home_link": {
+  "hinglish": "Home",
+  "en": "Home",
+  "hi": "होम",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "foot_faq_link": {
+  "hinglish": "Sawaal-jawaab (FAQ)",
+  "en": "FAQ",
+  "hi": "सवाल-जवाब (FAQ)",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "foot_seekho_link": {
+  "hinglish": "Seekho: market ke words",
+  "en": "Seekho: market words",
+  "hi": "सीखो: बाज़ार के शब्द",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "home_faq_more": {
+  "hinglish": "Aur sawaal hain? <a href=\"/faq\">Saare sawaal-jawaab dekho</a>.",
+  "en": "More questions? <a href=\"/faq\">See the full FAQ</a>.",
+  "hi": "और सवाल हैं? <a href=\"/faq\">सारे सवाल-जवाब देखो</a>।",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "crumb_aria": {
+  "hinglish": "Breadcrumb",
+  "en": "Breadcrumb",
+  "hi": "ब्रेडक्रंब",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "seo_og_alt_stock": {
+  "hinglish": "{name} ka asli 1 saal ka chart DalalRider game mein race track ban gaya",
+  "en": "One year of the real {name} chart as a race track in the DalalRider game",
+  "hi": "{name} का असली 1 साल का चार्ट DalalRider गेम में रेस ट्रैक बन गया",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "seo_og_alt_land": {
+  "hinglish": "DalalRider: {what} asli stock chart pe",
+  "en": "DalalRider: {what} on a real stock chart",
+  "hi": "DalalRider: {what} असली स्टॉक चार्ट पे",
+  "where": "SEO footer / breadcrumbs (builder)",
+  "vars": []
+ },
+ "home_h1_sr": {
+  "hinglish": ": real stock chart pe free bike game",
+  "en": ": a free bike game on real stock charts",
+  "hi": ": असली स्टॉक चार्ट पे फ़्री बाइक गेम",
+  "where": "home H1 (visually hidden, after the logo) so each language's home has its own H1 (builder)",
+  "vars": []
  }
 }

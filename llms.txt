@@ -13,6 +13,7 @@
 - [Cycle game](https://dalalrider.in/cycle-game): the lightest ride, longest hang time for backflips
 - [Stock market game / share market game](https://dalalrider.in/stock-market-game): no trading, you ride the chart; opens today's Daily Ride
 - Each page also exists in English (/en/…) and Hindi (/hi/…), e.g. [बाइक राइडर गेम](https://dalalrider.in/hi/bike-rider-game)
+- Each stock page has its own quick FAQ built from the latest year of data (1-year move, biggest up/down day, year high/low)
 
 ## Stock chart rides
 - [NIFTY 50](https://dalalrider.in/ride/nifty)
@@ -28,6 +29,24 @@
 - [Axis Bank](https://dalalrider.in/ride/axisbank)
 - [Mahindra & Mahindra](https://dalalrider.in/ride/mm)
 
+## Help and FAQ
+- [FAQ](https://dalalrider.in/faq): 18 common questions: is it free, real money (no), download (no), phones, controls, Aaram se vs Asli Trader modes, GAP UP/DOWN, tow truck, Daily Ride, data source and freshness, languages, sharing, safety for kids, not financial advice
+- Also in [English](https://dalalrider.in/en/faq) and [हिंदी](https://dalalrider.in/hi/faq)
+
+## Seekho: stock market words explained (educational, not advice)
+- [Seekho glossary index](https://dalalrider.in/seekho) · [English](https://dalalrider.in/en/seekho) · [हिंदी](https://dalalrider.in/hi/seekho)
+- [Stop loss](https://dalalrider.in/seekho/stop-loss)
+- [Bull and bear market](https://dalalrider.in/seekho/bull-bear)
+- [Circuit breaker, upper/lower circuit](https://dalalrider.in/seekho/circuit-breaker)
+- [Gap up and gap down](https://dalalrider.in/seekho/gap-up-gap-down)
+- [All-time high (ATH)](https://dalalrider.in/seekho/all-time-high)
+- [Averaging down](https://dalalrider.in/seekho/averaging-down)
+- [HODL](https://dalalrider.in/seekho/hodl)
+- [NIFTY 50](https://dalalrider.in/seekho/nifty-50)
+- [P&L (profit and loss)](https://dalalrider.in/seekho/p-and-l)
+- [Volatility](https://dalalrider.in/seekho/volatility)
+- Each word: a plain definition, how it shows up in the game, a link to a chart ride that shows it, and a "game hai, advice nahi" disclaimer. Hindi pages: /hi/seekho/<word>.
+
 ## How it plays
 - Controls: gas/brake, jump, lean to flip, boost. On phones, gas can run automatically.
 - Two modes: "Aaram se" (relaxed) and "Asli Trader" (hard, strict landings, ×1.5 points).
@@ -40,3 +59,4 @@
 - Genre: casual bike racing / physics rider mini game
 - Price: free
 - Data: daily closing prices for the last year, refreshed daily
+- Sitemap (all pages, 3 languages): https://dalalrider.in/sitemap.xml

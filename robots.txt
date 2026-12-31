@@ -1,7 +1,8 @@
 # DalalRider: free browser bike/auto/cycle rider game on real NIFTY 50 stock charts.
 # All crawlers welcome, including search engines, AI search/answer bots and AI training bots.
 User-agent: *
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
+# Content signals (Cloudflare): search=yes, ai-input=yes, ai-train=yes. Kept as a comment: every use is allowed below anyway,
+# and strict robots.txt validators (Lighthouse) reject the unknown directive.
 Allow: /
 
 User-agent: GPTBot
