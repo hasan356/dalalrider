@@ -5,7 +5,7 @@ import PAGES from "./pages.js";
 export const SITE = "https://dalalrider.in";
 export const HOST = "dalalrider.in";
 // Date the hand-written pages (FAQ, Seekho, game landings) last changed: bump when their copy changes.
-export const CONTENT_DATE = "2026-12-31";
+export const CONTENT_DATE = "2027-01-01";
 
 export const LANGS = {
   hinglish: { i: 0, pre: "", html: "en-IN", og: "en_IN", href: "en-IN", label: "Hinglish" },
@@ -33,6 +33,8 @@ export const LANDINGS = {
   cycle:  { path: "/cycle-game",         deep: { veh: "cycle" } },
   market: { path: "/stock-market-game",  deep: { daily: 1 } },
 };
+// other search phrasings of a landing page: 301 to the canonical path (never in the sitemap or links)
+export const ALIASES = { "/bike-riding-game": "/bike-rider-game", "/bike-game": "/bike-rider-game" };
 export const TERMS = Object.keys(PAGES.terms);
 
 // absolute URL of a page (path in its language-less Hinglish form) in one language

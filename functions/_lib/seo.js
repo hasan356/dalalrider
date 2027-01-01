@@ -171,7 +171,7 @@ export function notFound(lang) {
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1a1240;color:#fff4e0;font:18px "Baloo 2",system-ui,sans-serif;text-align:center;padding:20px}
 h1{font:400 34px "Rozha One",Georgia,serif;color:#ffb627;margin:0 0 8px}a{display:inline-block;margin-top:18px;background:#ffb627;color:#1a1240;font-weight:800;padding:12px 22px;border-radius:14px;text-decoration:none}</style>
 </head><body><main><h1>${esc(t(lang, "seo_404_h1"))}</h1><p>${esc(t(lang, "seo_404_body"))}</p>
-<a href="${home}">${esc(t(lang, "seo_404_cta"))}</a></main></body></html>`, { status: 404, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=600" } });
+<a href="${home}">${esc(t(lang, "seo_404_cta"))}</a><p style="margin-top:14px"><a href="${pagePath(lang, "/faq")}" style="background:none;color:#ffb627;padding:0;margin:0">${esc(t(lang, "foot_faq_link"))}</a> · <a href="${pagePath(lang, "/seekho")}" style="background:none;color:#ffb627;padding:0;margin:0">${esc(t(lang, "foot_seekho_link"))}</a></p></main></body></html>`, { status: 404, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=600" } });
 }
 
 // related-links block for game pages (rendered into section#seo-more)
@@ -238,7 +238,8 @@ export const stockHandler = lang => async ({ request, env, params, waitUntil }) 
   const faqHtml = qa.length ? `<h2>${esc(p(lang, PAGES.ui.stock_faq_h, v))}</h2><div class="faq">` + qa.map(([q, a]) =>
     `<details open><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("") + `</div>` : "";
   const others = Object.entries(STOCKS).filter(([k]) => k !== slug).map(([k, x]) => ["/ride/" + k, x.name]);
-  const more = faqHtml + relatedHtml(lang, [[p(lang, PAGES.ui.stock_related_stocks), others], [t(lang, "land_more_lead"), gameLinks(lang).concat([["/daily", t(lang, "land_daily_link")]])],
+  const games = gameLinks(lang).map(([path, label]) => [path, path === LANDINGS.bike.path ? t(lang, "land_bike_link_alt") : label]);
+  const more = faqHtml + relatedHtml(lang, [[p(lang, PAGES.ui.stock_related_stocks), others], [t(lang, "land_more_lead"), games.concat([["/daily", t(lang, "land_daily_link")]])],
     [p(lang, PAGES.ui.stock_related_learn), learnLinks(lang, STOCK_TERMS[slug] || STOCK_TERMS.default)]]);
   const ld = [...siteLd(lang), videoGameLd(lang, "/ride/" + slug, { headline: title.replace(/ · DalalRider$/, ""), description: desc, image: ogFor(slug) }),
     breadcrumbLd(lang, crumbs)];
@@ -259,10 +260,18 @@ export const landingHandler = (lang, key) => async ({ request, env }) => {
   const intro = `<h1>${esc(t(lang, k + "_h1"))}</h1>\n` + [1, 2, 3].map(n => `<p>${esc(t(lang, k + "_p" + n))}</p>`).join("\n")
     + `\n<p class="links">${esc(t(lang, "land_links_lead"))} ${stocks}</p>\n<p class="links">${esc(t(lang, "land_more_lead"))} ${more}</p>`;
   const crumbs = [[t(lang, k + "_link"), P.path]];
-  const related = relatedHtml(lang, [[p(lang, PAGES.ui.stock_related_learn), learnLinks(lang, key === "market" ? ["nifty-50", "bull-bear", "p-and-l"] : ["gap-up-gap-down", "stop-loss", "hodl"])]]);
-  const ld = [...siteLd(lang), videoGameLd(lang, P.path, { headline: title.replace(/ · DalalRider$/, ""), description: desc, image: ogFor(P.path.slice(1)) }),
-    breadcrumbLd(lang, crumbs)];
+  // per-vehicle guide + FAQ (i18n/pages.json → landing.<key>), below the board
+  const X = (PAGES.landing || {})[key] || {};
+  const guide = (X.sections || []).map(x => `<h2>${esc(p(lang, x.h))}</h2><p>${esc(p(lang, x.p))}</p>`).join("");
+  const qa = (X.faq || []).map(x => [p(lang, x.q), p(lang, x.a)]);
+  const faqHtml = qa.length ? `<h2>${esc(p(lang, X.faq_h))}</h2><div class="faq">` + qa.map(([q, a]) =>
+    `<details open><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("") + `</div>` : "";
+  const related = guide + faqHtml + relatedHtml(lang, [[p(lang, PAGES.ui.stock_related_learn), learnLinks(lang, key === "market" ? ["nifty-50", "bull-bear", "p-and-l"] : ["gap-up-gap-down", "stop-loss", "hodl"])]]);
+  const vg = { headline: title.replace(/ · DalalRider$/, ""), description: desc, image: ogFor(P.path.slice(1)) };
+  if (X.ld) Object.assign(vg, { name: p(lang, X.ld.name), alternateName: ["DalalRider", "दलाल राइडर", ...X.ld.alt], keywords: X.ld.keywords, genre: X.ld.genre });
+  const ld = [...siteLd(lang), videoGameLd(lang, P.path, vg), breadcrumbLd(lang, crumbs)];
+  if (qa.length) ld.push(faqLd(lang, qa));
   const deep = { ...P.deep, land: key, title: Object.fromEntries(Object.keys(LANGS).map(l => [l, t(l, k + "_title")])) };
   return rewrite(page, { lang, path: P.path, title, desc, intro, deep, ld, crumbs, more: related,
-    og: ogFor(P.path.slice(1)), ogAlt: t(lang, "seo_og_alt_land", { what: t(lang, k + "_link") }) });
+    og: ogFor(P.path.slice(1)), ogAlt: DICT[k + "_og_alt"] ? t(lang, k + "_og_alt") : t(lang, "seo_og_alt_land", { what: t(lang, k + "_link") }) });
 };

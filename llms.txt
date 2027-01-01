@@ -8,11 +8,11 @@
 - [English version](https://dalalrider.in/en/) · [हिंदी version](https://dalalrider.in/hi/)
 
 ## Game pages
-- [Bike rider game](https://dalalrider.in/bike-rider-game): free bike game in the browser, a dirt bike on real stock charts
-- [Auto rickshaw game](https://dalalrider.in/auto-rickshaw-game): drive a three-wheeler auto over the chart, don't tip over
-- [Cycle game](https://dalalrider.in/cycle-game): the lightest ride, longest hang time for backflips
+- [Bike riding game](https://dalalrider.in/bike-rider-game): free bike riding game in the browser: a dirt bike on real stock charts, with a beginner guide and bike FAQ. No download, runs on low-end Android
+- [Auto rickshaw driving game](https://dalalrider.in/auto-rickshaw-game): drive a three-wheeler auto over the chart, don't tip over
+- [Cycle riding game](https://dalalrider.in/cycle-game): the lightest ride, longest hang time for backflips
 - [Stock market game / share market game](https://dalalrider.in/stock-market-game): no trading, you ride the chart; opens today's Daily Ride
-- Each page also exists in English (/en/…) and Hindi (/hi/…), e.g. [बाइक राइडर गेम](https://dalalrider.in/hi/bike-rider-game)
+- Each page also exists in English (/en/…) and Hindi (/hi/…), e.g. [बाइक राइडिंग गेम](https://dalalrider.in/hi/bike-rider-game)
 - Each stock page has its own quick FAQ built from the latest year of data (1-year move, biggest up/down day, year high/low)
 
 ## Stock chart rides
@@ -56,7 +56,7 @@
 - Runs on low-end Android phones: graphics quality adapts automatically to keep the frame rate up.
 
 ## Facts
-- Genre: casual bike racing / physics rider mini game
+- Genre: casual bike riding / bike racing game, physics motorbike mini game
 - Price: free
 - Data: daily closing prices for the last year, refreshed daily
 - Sitemap (all pages, 3 languages): https://dalalrider.in/sitemap.xml

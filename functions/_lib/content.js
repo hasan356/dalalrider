@@ -99,7 +99,9 @@ export const faqHandler = lang => async () => {
 };
 
 const termSetLd = lang => ({ "@type": "DefinedTermSet", "@id": pageUrl(lang, "/seekho") + "#set", name: p(lang, U.seekho_set_name), url: pageUrl(lang, "/seekho"), inLanguage: LANGS[lang].html });
-const firstSentence = s => { const m = String(s).match(/^.+?[.।:](\s|$)/); return (m ? m[0] : s).trim(); };
+// card blurb: the definition's first whole sentence (two if the first is very short); never cut at a colon
+const firstSentence = s => { const m = String(s).match(/^.{60,}?[.।!?](?=\s|$)/) || String(s).match(/^.+?[.।!?](?=\s|$)/);
+  return (m ? m[0] : String(s)).trim().replace(/\s*[:;,]$/, "."); };
 
 export const seekhoHandler = lang => async () => {
   const cards = TERMS.map(k => { const T = PAGES.terms[k];

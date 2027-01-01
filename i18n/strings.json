@@ -1722,16 +1722,16 @@
  },
  "misc_page_title": {
   "hinglish": "DalalRider — Bike rider game on real Indian stock charts",
-  "en": "Free Bike Rider Game on Real Indian Stock Charts · DalalRider",
+  "en": "Free Bike Game on Real Indian Stock Charts · DalalRider",
   "hi": "DalalRider — असली इंडियन स्टॉक चार्ट पे बाइक राइडर गेम",
   "where": "<title>, og/twitter title, closeSheet() navTo",
   "vars": [],
   "note": "Hindi is 140%; fine for a tab title"
  },
  "misc_meta_desc": {
-  "hinglish": "Free bike rider game jiska track hai real NIFTY 50 chart. Bike, auto ya cycle chalao, crash pe backflip, bull run pe wheelie. No download, no real money.",
-  "en": "Play a free bike rider game in English: ride a bike, auto-rickshaw or cycle over real NIFTY 50 and NSE stock charts, pull backflips and get roasted. No download, no sign-up, no real money.",
-  "hi": "फ़्री बाइक राइडर गेम जिसका ट्रैक है असली NIFTY 50 चार्ट। बाइक, ऑटो या साइकिल चलाओ, क्रैश पे बैकफ़्लिप, बुल रन पे व्हीली। कोई डाउनलोड नहीं, कोई असली पैसा नहीं।",
+  "hinglish": "Free bike riding game jiska track hai real NIFTY 50 chart. Bike, auto ya cycle chalao, backflip maaro, roast khao. No download, no real money.",
+  "en": "A free bike riding game on real NIFTY 50 and NSE stock charts: ride a bike, auto or cycle, pull backflips, get roasted. No download, no real money.",
+  "hi": "फ़्री बाइक राइडिंग गेम जिसका ट्रैक है असली NIFTY 50 चार्ट। बाइक, ऑटो या साइकिल चलाओ, बैकफ़्लिप मारो, रोस्ट खाओ। कोई डाउनलोड नहीं, कोई असली पैसा नहीं।",
   "where": "meta description ~L7 (og/twitter variants shorter)",
   "vars": []
  },
